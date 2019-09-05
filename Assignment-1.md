@@ -1,7 +1,7 @@
 ## Instructions
-1. Review [Session 1 materials](TBD)
+1. Review [Session 1 materials](TBD).
 2. Accept the invite to the class mailing list. If you prefer a different e-mail, let me know.
-3. Document your work on the web with a short blog post -- ***Due Sunday, September 8***
+3. Complete the [assignment as described on the Session 1 page](https://github.com/ml5js/Intro-ML-Arts-IMA/tree/source/01_intro#assignment) and post a link to your work below. -- ***Due Sunday, September 8***
 
 ### Post your work
 * Name -- [post title](post url)
