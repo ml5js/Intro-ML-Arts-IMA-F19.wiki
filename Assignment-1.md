@@ -8,3 +8,4 @@
 * Angelo Tiu -- [Post Title](https://docs.google.com/document/d/1xFM_Xgx7qtlP5rA4oGmN1V9S6nesag3cluhtoJLdOQY/edit?usp=sharing)
 * Yulin Lai -- [Post Title](https://docs.google.com/document/d/188gg9t9bF1rf_pYMyk8-mPMfaKjjQ_TdOCv8QmFFalM/edit?usp=sharing)
 * Tony Xie -- [Feel Better AI](https://tony424681200.wordpress.com)
+*Andri Kumar -- [Shower Temp AI](https://www.andrikumar.com/intro-to-machine-learning)
