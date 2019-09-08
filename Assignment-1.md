@@ -9,3 +9,4 @@
 * Yulin Lai -- [Post Title](https://docs.google.com/document/d/188gg9t9bF1rf_pYMyk8-mPMfaKjjQ_TdOCv8QmFFalM/edit?usp=sharing)
 * Tony Xie -- [Feel Better AI](https://tony424681200.wordpress.com)
 * Andri Kumar -- [Shower Temp AI](https://www.andrikumar.com/intro-to-machine-learning)
+* Xinda Ma -- [Assignment1](https://drive.google.com/file/d/10k0lkIW2uiTbA9www26YdzGKNHEtTif5/view?usp=sharing)
