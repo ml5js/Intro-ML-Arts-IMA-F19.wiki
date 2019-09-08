@@ -10,3 +10,4 @@
 * Tony Xie -- [Feel Better AI](https://tony424681200.wordpress.com)
 * Andri Kumar -- [Shower Temp AI](https://www.andrikumar.com/intro-to-machine-learning)
 * Xinda Ma -- [Assignment1](https://drive.google.com/file/d/10k0lkIW2uiTbA9www26YdzGKNHEtTif5/view?usp=sharing)
+* Amin Ali -- [Sept9HW](https://wp.nyu.edu/aaa1072/2019/09/08/september-9th-homework/)
