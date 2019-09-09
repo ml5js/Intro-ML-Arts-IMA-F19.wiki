@@ -17,3 +17,4 @@
 * Heather -- [Link to 1st Assignment](https://medium.com/@heatherkim_75557/week-1-assignments-81d99b2b272)
 * Peiling Jiang -- [A Glance of AI](https://blog.jpl.design/posts/machine-learning-for-the-arts/a-glance-of-ai/)
 * Ethan Printz -- [Intro to ML](https://ethanprintz.com/MachineLearningForArt/Assignment1/)
+* Lyujiang Chen (Jeremy) -- [Posts](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
