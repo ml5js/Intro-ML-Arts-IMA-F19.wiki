@@ -13,3 +13,5 @@
 * Amin Ali -- [Sept9HW](https://wp.nyu.edu/aaa1072/2019/09/08/september-9th-homework/)
 * Robert Ye -- [introduction to ML](https://wp.nyu.edu/robertml/)
 * Carol Wang -- [Week1 Assignment](https://drive.google.com/file/d/1cTLGYUXOSOLsW5Dr6zf4ZvNBL1f2UXVW/view?usp=sharing)
+* James (xiaoshi) liang -- [best sarcasm ever](https://wp.nyu.edu/xl2616/2019/09/08/01/)
+
