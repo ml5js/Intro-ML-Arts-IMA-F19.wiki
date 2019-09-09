@@ -1,12 +1,12 @@
-# p5.js, JavaScript resources
+## p5.js, JavaScript resources
 
-## p5.js review
+### p5.js review
 * [Learning While Mkaing p5.js with Lauren McCarthy](https://youtu.be/1k3X4DLDHdc)
 * [Introducing the p5.js web editor!](https://youtu.be/dtHxDggkBYc)
 * [p5.js web editor with Cassie Tarakajian](https://youtu.be/x1rJJRVTpAI)
 * [Code! Programming with p5.js playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 
-## HTML / CSS / p5.dom.js
+### HTML / CSS / p5.dom.js
 * [Tutorial: Beyond the Canvas, using p5.dom](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 * [Tutorial: Intro to HTML/CSS basics](https://github.com/ITPNYU/ICM-2018/wiki/Intro-to-HTML-and-CSS)
 * [Mozilla: Introduction to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Getting_started)
@@ -15,6 +15,6 @@
 * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
 * [Coding Train Video Tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
 
-## Working outside the p5.js web editor
+### Working outside the p5.js web editor
 * [Local Server for p5.js Wiki](https://github.com/processing/p5.js/wiki/Local-server)
 * [Coding Train 2018 Workflow Videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zu_uqEA6NqhLzKLACwU74X)
