@@ -16,3 +16,4 @@
 * James (xiaoshi) liang -- [best sarcasm ever](https://wp.nyu.edu/xl2616/2019/09/08/01/)
 * Heather -- [Link to 1st Assignment](https://medium.com/@heatherkim_75557/week-1-assignments-81d99b2b272)
 * Peiling Jiang -- [A Glance of AI](https://blog.jpl.design/posts/machine-learning-for-the-arts/a-glance-of-ai/)
+* Ethan Printz -- [Intro to ML](https://ethanprintz.com/MachineLearningForArt/Assignment1/)
