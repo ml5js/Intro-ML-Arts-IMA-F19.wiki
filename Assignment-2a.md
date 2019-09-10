@@ -6,5 +6,6 @@
 ### Post your work
 * Name -- [post title](post url)
 * Andri, [Image Classification](https://www.andrikumar.com/intro-to-machine-learning)
+* Heather -- [Assignment 2](https://medium.com/heathers-ima-blog/week-2-assignment-c17e37f8d6d3)
 
 
