@@ -17,3 +17,4 @@
 * Claire Ma -- [Assignment 2A](https://drive.google.com/file/d/1GZ4mM2ZtI58fA0i4WrEajHStceUvLa_p/view?usp=sharing)
 * Peiling Jiang -- [ImageNet](https://blog.jpl.design/posts/machine-learning-for-the-arts/imagenet/)
 * Lyujiang Chen (Jeremy): [Posts](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
+* Ethan Printz -- [Assignment 2A](https://ethanprintz.com/MachineLearningForArt/Assignment2A/)
