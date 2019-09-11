@@ -15,3 +15,4 @@
 * Carol Wang -- [Assignment 2A](https://wp.nyu.edu/carolavatarwk1/machine-learning-assignment-2a/)
 * Yulin Lai -- [Assignment 2A](https://docs.google.com/document/d/1Sgiy4_PpUmhoTT9qYKDTEnte5uZBcVLOogsmVhHdUgM/edit?usp=sharing)
 * Claire Ma -- [Assignment 2A](https://drive.google.com/file/d/1GZ4mM2ZtI58fA0i4WrEajHStceUvLa_p/view?usp=sharing)
+* Peiling Jiang -- [Assignment 2A](https://blog.jpl.design/posts/machine-learning-for-the-arts/imagenet/)
