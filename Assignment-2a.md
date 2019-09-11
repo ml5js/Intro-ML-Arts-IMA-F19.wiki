@@ -18,3 +18,4 @@
 * Peiling Jiang -- [ImageNet](https://blog.jpl.design/posts/machine-learning-for-the-arts/imagenet/)
 * Lyujiang Chen (Jeremy): [Posts](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * Ethan Printz -- [Assignment 2A](https://ethanprintz.com/MachineLearningForArt/Assignment2A/)
+* Tony Xie -- [Assignment 2A](https://tony424681200.wordpress.com/)
