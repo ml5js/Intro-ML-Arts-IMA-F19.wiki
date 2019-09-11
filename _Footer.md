@@ -1,3 +1,1 @@
-Introduction to ML 
-
-Lyujiang Chen (Jeremy): [Posts](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
+This is a footer! Use the edit button at the top of the page!
