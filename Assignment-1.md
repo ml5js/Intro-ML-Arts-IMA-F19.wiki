@@ -18,3 +18,4 @@
 * Peiling Jiang -- [A Glance of AI](https://blog.jpl.design/posts/machine-learning-for-the-arts/a-glance-of-ai/)
 * Ethan Printz -- [Intro to ML](https://ethanprintz.com/MachineLearningForArt/Assignment1/)
 * Lyujiang Chen (Jeremy) -- [Posts](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
+* Alison Huang -- [HW1](https://alisonhuang.weebly.com/ml5/week-1)
