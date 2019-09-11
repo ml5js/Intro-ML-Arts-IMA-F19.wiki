@@ -11,3 +11,4 @@
 * Jasmine -- [Assignment2A](https://wp.nyu.edu/machinelearningjasmine/2019/09/11/assignment-2a/)
 * James -- [02a](https://wp.nyu.edu/xl2616/2019/09/10/02a/)
 * Amin Ali -- [Sept10HW](http://wp.nyu.edu/aaa1072/2019/09/11/september-10th-assignment-2a/)
+* Angelo Tiu -- [Image Classification](http://wp.nyu.edu/tisch-lactoseintolerance/2019/09/11/intro-to-machine-learning-for-the-arts-blog-post-9-10-image-classification/)
