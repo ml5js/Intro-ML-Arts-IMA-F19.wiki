@@ -13,3 +13,4 @@
 * Amin Ali -- [Sept10HW](http://wp.nyu.edu/aaa1072/2019/09/11/september-10th-assignment-2a/)
 * Angelo Tiu -- [Image Classification](http://wp.nyu.edu/tisch-lactoseintolerance/2019/09/11/intro-to-machine-learning-for-the-arts-blog-post-9-10-image-classification/)
 * Carol Wang -- [Assignment 2A](https://wp.nyu.edu/carolavatarwk1/machine-learning-assignment-2a/)
+* Yulin Lai -- [Assignment 2A](https://docs.google.com/document/d/1Sgiy4_PpUmhoTT9qYKDTEnte5uZBcVLOogsmVhHdUgM/edit?usp=sharing)
