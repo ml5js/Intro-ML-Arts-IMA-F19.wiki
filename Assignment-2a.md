@@ -16,3 +16,4 @@
 * Yulin Lai -- [Assignment 2A](https://docs.google.com/document/d/1Sgiy4_PpUmhoTT9qYKDTEnte5uZBcVLOogsmVhHdUgM/edit?usp=sharing)
 * Claire Ma -- [Assignment 2A](https://drive.google.com/file/d/1GZ4mM2ZtI58fA0i4WrEajHStceUvLa_p/view?usp=sharing)
 * Peiling Jiang -- [ImageNet](https://blog.jpl.design/posts/machine-learning-for-the-arts/imagenet/)
+* Lyujiang Chen (Jeremy): [Posts](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
