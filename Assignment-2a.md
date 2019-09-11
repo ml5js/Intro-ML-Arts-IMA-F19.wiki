@@ -10,3 +10,4 @@
 * Robert-- [Classification](https://wp.nyu.edu/robertml/classification/preview_id=786&preview_nonce=f5fc1f8777&post_format=standard&_thumbnail_id=-1&preview=true)
 * Jasmine -- [Assignment2A](https://wp.nyu.edu/machinelearningjasmine/2019/09/11/assignment-2a/)
 * James -- [02a](https://wp.nyu.edu/xl2616/2019/09/10/02a/)
+* Amin Ali -- [Sept10HW](http://wp.nyu.edu/aaa1072/2019/09/11/september-10th-assignment-2a/)
