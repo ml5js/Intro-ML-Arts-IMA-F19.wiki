@@ -13,6 +13,11 @@
 * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
 * [Coding Train Video Tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
 
+## JSON
+* [p5.js JSON wiki](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON#json)
+* [What is JSON Part 1 Video Tutorial](https://youtu.be/_NFkzw6oFtQ)
+* [What is JSON Part 2 Video Tutorial](https://youtu.be/118sDpLOClw)
+
 ## Working outside the p5.js web editor
 * [Local Server for p5.js Wiki](https://github.com/processing/p5.js/wiki/Local-server)
 * [Coding Train 2018 Workflow Videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zu_uqEA6NqhLzKLACwU74X)
