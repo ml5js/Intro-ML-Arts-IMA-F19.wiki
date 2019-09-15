@@ -8,3 +8,4 @@
 * Alison Huang -- [Week 2b](https://alisonhuang.weebly.com/ml5/week-2b), [ml5 and Teachable Machine Image Classification copy](https://editor.p5js.org/ach549@nyu.edu/sketches/XxXIIgOBN)
 * Claire Ma -- [Week 2b](https://wp.nyu.edu/xm572/category/machine-learning-for-arts/),[Image Classification Assignment](https://editor.p5js.org/ClaireMa/sketches/KFrAG_Fzp)
 * Tony Xie -- [Week 2b](https://tony424681200.wordpress.com),[Image Classification Assignment](https://editor.p5js.org/rala_nice/sketches/k79Gg3lxh)
+* Yulin Lai -- [Week 2b](https://yulinlai.wordpress.com/2019/09/14/week-2-assignment-b/),[Image Classification Assignment](https://editor.p5js.org/Yulin/sketches/yFewBTQIH)
