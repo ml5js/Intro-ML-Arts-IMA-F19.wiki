@@ -1,7 +1,7 @@
 ## Instructions
 1. Review [Session 2B materials](https://github.com/ml5js/Intro-ML-Arts-IMA/tree/source/02_ml_models#session-b-transfer-learning).
 2. Complete [the reading / viewing](https://github.com/ml5js/Intro-ML-Arts-IMA/blob/source/02_ml_models/README.md#reading--viewing-1).
-3. Complete the [assignment as described on the Session 2 page](https://github.com/ml5js/Intro-ML-Arts-IMA/blob/source/02_ml_models/README.md#assignment-2b) and post a link to your work below. -- ***Due Sunday, September 15 at 6pm***
+3. Complete the [assignment as described on the Session 2 page](https://github.com/ml5js/Intro-ML-Arts-IMA/blob/source/02_ml_models/README.md#assignment-2b) and post a link to your work below. -- ***Due Sunday, September 15***
 
 ### Post your work
 * Name -- [post title](post url), [code title](code url)
