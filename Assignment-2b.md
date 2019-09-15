@@ -9,4 +9,4 @@
 * Claire Ma -- [Week 2b](https://wp.nyu.edu/xm572/category/machine-learning-for-arts/),[Image Classification Assignment](https://editor.p5js.org/ClaireMa/sketches/KFrAG_Fzp)
 * Tony Xie -- [Week 2b](https://tony424681200.wordpress.com),[Image Classification Assignment](https://editor.p5js.org/rala_nice/sketches/k79Gg3lxh)
 * Yulin Lai -- [Week 2b](https://yulinlai.wordpress.com/2019/09/14/week-2-assignment-b/),[Image Classification Assignment](https://editor.p5js.org/Yulin/sketches/yFewBTQIH)
-* Andri Kumar -- [Week 2b](https://www.andrikumar.com/intro-to-machine-learning),[Image Classification Assignment]
+* Andri Kumar -- [Week 2b](https://andrikumar.com/intro-to-machine-learning), [Assignment](https://editor.p5js.org/andrikumar/sketches/FOTb9JxMu)
