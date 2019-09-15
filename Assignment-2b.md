@@ -6,3 +6,4 @@
 ### Post your work
 * Name -- [post title](post url), [code title](code url)
 * Alison Huang -- [Week 2b](https://alisonhuang.weebly.com/ml5/week-2b), [ml5 and Teachable Machine Image Classification copy](https://editor.p5js.org/ach549@nyu.edu/sketches/XxXIIgOBN)
+* Claire Ma -- [Week 2b](https://wp.nyu.edu/xm572/category/machine-learning-for-arts/),[Image Classification Assignment](https://editor.p5js.org/ClaireMa/sketches/KFrAG_Fzp)
