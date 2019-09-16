@@ -11,3 +11,4 @@
 * Yulin Lai -- [Week 2b](https://yulinlai.wordpress.com/2019/09/14/week-2-assignment-b/),[Image Classification Assignment](https://editor.p5js.org/Yulin/sketches/yFewBTQIH)
 * Andri Kumar -- [Week 2b](https://andrikumar.com/intro-to-machine-learning), [Assignment](https://editor.p5js.org/andrikumar/sketches/FOTb9JxMu)
 * Jeremy Chen -- [Week 2b](https://spark.adobe.com/page/z4BQvhR9rz1Mu/), [nuts classification](https://editor.p5js.org/jeremycricchus@gmail.com/full/IKb6iz4l6)
+* Amin Ali -- [Week2B](https://wp.nyu.edu/aaa1072/2019/09/16/assignment-2b/), [Napkin Yourself] (https://editor.p5js.org/meanoo/sketches/YnlMgtWaR)
