@@ -18,3 +18,4 @@
 * Robert Ye -- [week 2B](https://wp.nyu.edu/robertml/machine-learning-with-emoji/), [machine learning with emoji](https://editor.p5js.org/zy1133/sketches/gBbljamCQ)
 * Carol Wang -- [week 2B](https://wp.nyu.edu/carolavatarwk1/machine-learning-assignment-2b/), [bouncing ball](https://editor.p5js.org/wkr.carol/sketches/Lw9ePpPJh)
 * Cass Yao -- [week 2B](https://wp.nyu.edu/hy1460/2019/09/16/2b/), [bouncing ball](https://editor.p5js.org/Cass_Yao/sketches/sNPuGZ3ta)
+* Peiling Jiang -- [Week 2B](https://blog.jpl.design/posts/machine-learning-for-the-arts/apple/), [aPPle!](https://editor.p5js.org/peilingjiang/sketches/043oUt7_c)
