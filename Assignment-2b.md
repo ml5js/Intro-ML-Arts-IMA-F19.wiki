@@ -20,3 +20,4 @@
 * Cass Yao -- [week 2B](https://wp.nyu.edu/hy1460/2019/09/16/2b/), [bouncing ball](https://editor.p5js.org/Cass_Yao/sketches/sNPuGZ3ta)
 * Jasmine Sun -- [week 2b](https://wp.nyu.edu/machinelearningjasmine/2019/09/16/color-machine/), [color machine](https://editor.p5js.org/Jasmine/sketches/uZYyLhFak)
 * Peiling Jiang -- [Week 2B](https://blog.jpl.design/posts/machine-learning-for-the-arts/apple/), [aPPle!](https://editor.p5js.org/peilingjiang/sketches/043oUt7_c)
+* Ethan Printz -- [Rock Paper Scissors ML](https://ethanprintz.com/MachineLearningForArt/Assignment2B/), [Glitch.com Repo](https://glitch.com/~rockpaperscissors-ml)
