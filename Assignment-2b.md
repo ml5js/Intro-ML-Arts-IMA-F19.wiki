@@ -13,3 +13,4 @@
 * Jeremy Chen -- [Week 2b](https://spark.adobe.com/page/z4BQvhR9rz1Mu/), [nuts classification](https://editor.p5js.org/jeremycricchus@gmail.com/full/IKb6iz4l6)
 * Amin Ali -- [Week2B](https://wp.nyu.edu/aaa1072/2019/09/16/assignment-2b/), [Napkin Yourself](https://editor.p5js.org/meanoo/sketches/YnlMgtWaR)
 * Heather Kim -- [Week 2B ](https://medium.com/heathers-ima-blog/assignment-2b-b2da283d428f), [Judging Your Habits](https://editor.p5js.org/kimhy1031/sketches/KyTM6xdjs)
+* james liang -- [02b](https://wp.nyu.edu/xl2616/2019/09/15/02b-gesture-calculator/), [gesture calculator](https://editor.p5js.org/carrefinho/sketches/kPRLgKbaq)
