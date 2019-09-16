@@ -15,3 +15,4 @@
 * Heather Kim -- [Week 2B ](https://medium.com/heathers-ima-blog/assignment-2b-b2da283d428f), [Judging Your Habits](https://editor.p5js.org/kimhy1031/sketches/KyTM6xdjs)
 * james liang -- [02b](https://wp.nyu.edu/xl2616/2019/09/15/02b-gesture-calculator/), [gesture calculator](https://editor.p5js.org/carrefinho/sketches/kPRLgKbaq)
 * Robert Ye -- [week 2B](https://wp.nyu.edu/robertml/machine-learning-with-emoji/), [machine learning with emoji](https://editor.p5js.org/zy1133/sketches/gBbljamCQ)
+* Carol Wang -- [week 2B](https://wp.nyu.edu/carolavatarwk1/machine-learning-assignment-2b/), [bouncing ball](https://editor.p5js.org/wkr.carol/sketches/Lw9ePpPJh)
