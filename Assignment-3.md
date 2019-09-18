@@ -2,5 +2,16 @@
 1. Review [Session 3 materials](https://github.com/ml5js/Intro-ML-Arts-IMA/tree/source/03_ml_models).
 2. Complete the [assignment as described on the Session 3 page](https://github.com/ml5js/Intro-ML-Arts-IMA/blob/source/03_ml_models/README.md#assignment). Respond to the reading and document your assignment in a blog post and link below! --  ***Due Sunday, September 22 at 12pm***
 
-### Post your work
+## Post your work
 * Name -- [post title](post url)
+
+
+## Groups
+* Robert, Jeremy
+* Andri, Carol
+* Alison, Cass
+* Peiling, Heather
+* James, Ethan
+* Amin, Angelo
+* Yulin, Tony
+* Jasmine, Claire
