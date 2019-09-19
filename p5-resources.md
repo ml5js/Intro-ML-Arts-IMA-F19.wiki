@@ -1,8 +1,12 @@
 ## p5.js review
-* [Learning While Mkaing p5.js with Lauren McCarthy](https://youtu.be/1k3X4DLDHdc)
+* [Learning While Making p5.js with Lauren McCarthy](https://youtu.be/1k3X4DLDHdc)
 * [Introducing the p5.js web editor!](https://youtu.be/dtHxDggkBYc)
 * [p5.js web editor with Cassie Tarakajian](https://youtu.be/x1rJJRVTpAI)
 * [Code! Programming with p5.js playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+
+## `map()` and `lerp()`
+* [map() video tutorial](https://youtu.be/nicMAoW6u1g)
+* [lerp() video tutorial](https://youtu.be/8uLVnM36XUc)
 
 ## HTML / CSS / p5.dom.js
 * [Tutorial: Beyond the Canvas, using p5.dom](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
