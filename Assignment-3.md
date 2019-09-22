@@ -5,7 +5,7 @@
 ## Post your work
 * Name -- [post title](post url)
 * Claire Ma -- [Assignment3](https://wp.nyu.edu/xm572/2019/09/22/82/)
-*Andri Kumar -- [MorseCode and COCO] (https://docs.google.com/document/d/1PXXj6wbF92HtFRXNInEpVI-uONSYY0Gqg_rbgxXatmU/edit?usp=sharing)
+* Andri Kumar -- [MorseCode and COCO] (https://docs.google.com/document/d/1PXXj6wbF92HtFRXNInEpVI-uONSYY0Gqg_rbgxXatmU/edit?usp=sharing)
 
 
 ## Groups
