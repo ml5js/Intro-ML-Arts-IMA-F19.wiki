@@ -4,6 +4,7 @@
 
 ## Post your work
 * Name -- [post title](post url)
+*Xinda Ma -- [Assignment3](https://wp.nyu.edu/xm572/2019/09/22/82/)
 
 
 ## Groups
