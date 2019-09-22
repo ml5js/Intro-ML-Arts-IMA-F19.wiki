@@ -7,7 +7,7 @@
 
 
 ## Groups
-* Robert, Jeremy [LED Chasing](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
+* Robert, Jeremy [LED Chasing Jeremy](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * Andri, Carol
 * Alison, Cass
 * Peiling, Heather
