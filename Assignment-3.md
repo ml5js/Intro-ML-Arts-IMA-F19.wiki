@@ -9,6 +9,7 @@
 * Andri Kumar -- [MorseCode and COCO](https://docs.google.com/document/d/1PXXj6wbF92HtFRXNInEpVI-uONSYY0Gqg_rbgxXatmU/edit?usp=sharing)
 * Robert -- [week3 homework](https://wp.nyu.edu/robertml/week-3-homework/)
 * james -- [03 - smile!](https://wp.nyu.edu/xl2616/2019/09/22/03-smile/)
+* jasmine sun -- [hipTheBall and reading responses](https://wp.nyu.edu/machinelearningjasmine/2019/09/22/hiptheball/)
 
 
 ## Groups
