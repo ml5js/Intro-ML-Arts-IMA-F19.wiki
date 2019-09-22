@@ -11,7 +11,7 @@
 * james -- [03 - smile!](https://wp.nyu.edu/xl2616/2019/09/22/03-smile/)
 * jasmine sun -- [hipTheBall and reading responses](https://wp.nyu.edu/machinelearningjasmine/2019/09/22/hiptheball/)
 * Tony -- [week3 assignment](https://tony424681200.wordpress.com)
-
+* Peiling -- [Violinist](https://blog.jpl.design/posts/machine-learning-for-the-arts/violinist/)
 
 ## Groups
 * Robert, Jeremy [LED Chasing Jeremy](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
