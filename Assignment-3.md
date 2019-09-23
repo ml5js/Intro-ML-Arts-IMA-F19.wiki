@@ -18,6 +18,7 @@
 * Jeremy - [LED Chasing Jeremy](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * Yulin- [Week 3 Assignment](https://yulinlai.wordpress.com/2019/09/22/automatic-fan-activator/)
 * Hetaher - [Violinist / Guitarist](https://www.heatherhkim.com/project-06)
+* Amin Ali - [Sept22](https://wp.nyu.edu/aaa1072/2019/09/22/sept-22-2019/)
 
 ## Groups
 * Robert, Jeremy
