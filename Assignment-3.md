@@ -12,6 +12,7 @@
 * jasmine sun -- [hipTheBall and reading responses](https://wp.nyu.edu/machinelearningjasmine/2019/09/22/hiptheball/)
 * Tony -- [week3 assignment](https://tony424681200.wordpress.com)
 * Peiling -- [Violinist](https://blog.jpl.design/posts/machine-learning-for-the-arts/violinist/)
+* Alison Huang -- [Week 3](https://alisonhuang.weebly.com/ml5/week-3)
 * Carol -- [Poses to Facilitate Morse Code](https://docs.google.com/document/d/1feUP7zIEczi-45XB0mWGQxGLbVON4Fjcynu7jPMPDa0/edit?usp=sharing)
 * Cass - [homework](https://wp.nyu.edu/hy1460/2019/09/23/ml-homework-3/)
 * Jeremy - [LED Chasing Jeremy](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
