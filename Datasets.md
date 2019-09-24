@@ -86,15 +86,15 @@ See [Datasets Google Doc](https://docs.google.com/document/d/1eUFUKt40iu72ckAPnq
 * [👏Naming paint colors!](https://aiweirdness.com/post/160985569682/paint-colors-designed-by-neural-network-part-2)
 * [👏AI knitting patterns](https://aiweirdness.com/post/173096796277/skyknit-when-knitters-teamed-up-with-a-neural)
 
-#Gizmodo
+# Gizmodo
 
-##Data Visualizations
+## Data Visualizations
 * [👏Global warming stripes](https://showyourstripes.info/)
 * [Energy sources in the United States - Map](https://www.washingtonpost.com/graphics/national/power-plants/?noredirect=on&utm_term=.66de037660e5)
 * [👏Chess moves - data visualization and dataset](https://io9.gizmodo.com/a-map-of-the-most-common-paths-for-all-32-chess-pieces-1709011131)
 * [👏Colors in paintings over time](https://blog.martinbellander.com/post/115411125748/the-colors-of-paintings-blue-is-the-new-orange)
 
-#Other
+# Other
 * [Spotify API](https://developer.spotify.com/documentation/web-api/)
 * [ICM list of datasets](https://github.com/ITPNYU/ICM-2018/wiki/Data-Sources)
 * [Petfinder API](https://www.petfinder.com/developers/)
