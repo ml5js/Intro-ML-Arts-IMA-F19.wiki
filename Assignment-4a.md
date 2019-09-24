@@ -8,4 +8,4 @@
 * Claire Ma -- [Trending Youtube Video](https://www.kaggle.com/datasnaek/youtube-new),  [Assignment4A](https://wp.nyu.edu/xm572/2019/09/24/assignment4a/)
 * Tony Xie -- [World Happiness Report](https://www.kaggle.com/unsdsn/world-happiness),  [Assignment4A](https://tony424681200.wordpress.com/)
 * Yulin lai -- [Recipe](http://www.shieldsgenealogy.com/recipe-nyc-dl.html),  [Recipe Dataset-Assignment4a](https://yulinlai.wordpress.com/2019/09/24/recipe-dataset-assignment-4a/)
-* Heather Kim -- [NYC Dog Names ](https://medium.com/heathers-ima-blog/assignment-4-81c0f5276c4)
+* Heather Kim -- [NYC Dog Names](https://www.kaggle.com/new-york-city/nyc-dog-names), [Assignment 4A](https://medium.com/heathers-ima-blog/assignment-4-81c0f5276c4)
