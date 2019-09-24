@@ -9,3 +9,4 @@
 * Tony Xie -- [World Happiness Report](https://www.kaggle.com/unsdsn/world-happiness),  [Assignment4A](https://tony424681200.wordpress.com/)
 * Yulin lai -- [Recipe](http://www.shieldsgenealogy.com/recipe-nyc-dl.html),  [Recipe Dataset-Assignment4a](https://yulinlai.wordpress.com/2019/09/24/recipe-dataset-assignment-4a/)
 * Heather Kim -- [NYC Dog Names](https://www.kaggle.com/new-york-city/nyc-dog-names), [Assignment 4A](https://medium.com/heathers-ima-blog/assignment-4-81c0f5276c4)
+* Jeremy Chen -- [Offenders' last words](https://www.tdcj.texas.gov/index.html), [Assignment 4A](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
