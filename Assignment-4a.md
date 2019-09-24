@@ -7,3 +7,4 @@
 * Name -- [dataset](data url), [post title](post url)
 * Claire Ma -- [Trending Youtube Video](https://www.kaggle.com/datasnaek/youtube-new),  [Assignment4A](https://wp.nyu.edu/xm572/2019/09/24/assignment4a/)
 * Tony Xie -- [World Happiness Report](https://www.kaggle.com/unsdsn/world-happiness),  [Assignment4A](https://tony424681200.wordpress.com/)
+* Yulin lai -- [Recipe](http://www.shieldsgenealogy.com/recipe-nyc-dl.html),  [Recipe Dataset-Assignment4a](https://yulinlai.wordpress.com/2019/09/24/recipe-dataset-assignment-4a/)
