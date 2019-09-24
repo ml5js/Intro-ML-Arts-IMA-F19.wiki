@@ -3,4 +3,5 @@
 2. Complete the [assignment as described on the Session 4 page](https://github.com/ml5js/Intro-ML-Arts-IMA/tree/source/04_diy_neural) and post a link to your dataset and post below. -- ***Due Wednesday, September 25, 9am***
 
 ### Post your work
+* Angelo -- [op.gg](https://www.kaggle.com/chuckephron/leagueoflegends/data) and [match data](https://www.kaggle.com/chuckephron/leagueoflegends/data), [datasets](http://wp.nyu.edu/tisch-lactoseintolerance/2019/09/24/dataset-11-24-19/)
 * Name -- [dataset](data url), [post title](post url)
