@@ -5,4 +5,4 @@
 ### Post your work
 * Angelo -- [op.gg](https://www.kaggle.com/chuckephron/leagueoflegends/data) and [match data](https://www.kaggle.com/chuckephron/leagueoflegends/data), [datasets](http://wp.nyu.edu/tisch-lactoseintolerance/2019/09/24/dataset-11-24-19/)
 * Name -- [dataset](data url), [post title](post url)
-* Claire Ma -- [Trending Youtube Video](https://www.kaggle.com/datasnaek/youtube-new),[Assignment4A](https://wp.nyu.edu/xm572/2019/09/24/assignment4a/)
+* Claire Ma -- [Trending Youtube Video](https://www.kaggle.com/datasnaek/youtube-new),  [Assignment4A](https://wp.nyu.edu/xm572/2019/09/24/assignment4a/)
