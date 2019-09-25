@@ -17,3 +17,4 @@
 * Peiling -- [Housing price in Beijing](https://www.kaggle.com/ruiqurm/lianjia), [Post](https://blog.jpl.design/posts/machine-learning-for-the-arts/housing-price/)
 * Ethan -- [NYC 311 Requests](https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9), [Post](https://www.ethanprintz.com/MachineLearningForArt/Assignment4A/) 
 * Alison -- [Austin Animal Center Shelter Outcomes](https://www.kaggle.com/aaronschlegel/austin-animal-center-shelter-outcomes-and), [Week 4a](https://alisonhuang.weebly.com/ml5/week-4a)
+* Cass - [4a](https://wp.nyu.edu/hy1460/2019/09/25/ml-homework-4a/)
