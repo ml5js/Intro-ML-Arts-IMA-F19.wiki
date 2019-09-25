@@ -11,3 +11,4 @@
 * Heather Kim -- [NYC Dog Names](https://www.kaggle.com/new-york-city/nyc-dog-names), [Assignment 4A](https://medium.com/heathers-ima-blog/assignment-4-81c0f5276c4)
 * Jeremy Chen -- [Offenders' last words](https://www.tdcj.texas.gov/index.html), [Assignment 4A](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * Andri Kumar -- [Andri's Life on Twitter](https://drive.google.com/file/d/101x_s2u2aBlJui0Fm0qIgQkVM7G1Fi79/view),[Blog Post](https://www.andrikumar.com/intro-to-machine-learning)
+* james -- [Metacritic games](https://www.kaggle.com/destring/metacritic-reviewed-games-since-2000), [04a - meta metacritic](https://wp.nyu.edu/xl2616/2019/09/24/04a-meta-metacritic/)
