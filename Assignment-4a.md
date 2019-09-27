@@ -19,3 +19,4 @@
 * Alison -- [Austin Animal Center Shelter Outcomes](https://www.kaggle.com/aaronschlegel/austin-animal-center-shelter-outcomes-and), [Week 4a](https://alisonhuang.weebly.com/ml5/week-4a)
 * Cass - [dataset](https://www.plants.usda.gov),[4a](https://wp.nyu.edu/hy1460/2019/09/25/ml-homework-4a/)
 * Jasmine - [Cocktails](https://www.kaggle.com/lishuyangkaggle/cocktails-hotaling-co), [Assignment 4A](https://wp.nyu.edu/machinelearningjasmine/2019/09/25/assignment-4a/)
+* Amin Ali - [Amazon Employee Access](https://www.openml.org/d/4135),[Assignment 4a](https://wp.nyu.edu/aaa1072/2019/09/27/assignment-4a/)
