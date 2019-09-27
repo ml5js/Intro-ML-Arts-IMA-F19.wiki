@@ -1,0 +1,6 @@
+## Instructions
+1. Review [Session 4 materials](https://github.com/ml5js/Intro-ML-Arts-IMA/tree/source/04_diy_neural).
+2. Complete the [assignment as described on the Session 4 page](https://github.com/ml5js/Intro-ML-Arts-IMA/blob/source/04_diy_neural/README.md#assignment-4b-due-sunday-september-29-at-6pm). Document your `ml5.neuralNetwork()` and answer the questions about ml5 in a blog post and link below! --  ***Due Sunday, September 29 at 6pm***
+
+## Post your work
+* Name -- [post title](post url)
