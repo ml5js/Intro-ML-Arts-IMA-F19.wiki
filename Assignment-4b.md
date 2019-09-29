@@ -8,3 +8,4 @@
 * Heather -- [Assignment 4b](https://medium.com/heathers-ima-blog/assignment-4-81c0f5276c4)
 * Amin Ali -- [Tic Tac Toe](https://wp.nyu.edu/aaa1072/2019/09/29/sept-29th/)
 * Tony Xie -- [Assignment 4b](https://tony424681200.wordpress.com/)
+* james -- [04b - it's a sony fanboy](https://wp.nyu.edu/xl2616/2019/09/29/04b-its-a-sony-fanboy/)
