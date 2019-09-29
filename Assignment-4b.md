@@ -15,3 +15,4 @@
 * Alison Huang --[Week 4b](https://alisonhuang.weebly.com/ml5/week-4b)
 * Robert --[Week 4b](https://wp.nyu.edu/robertml/titanic-dataset/)
 * Carol --[Week 4b](https://wp.nyu.edu/carolavatarwk1/machine-learning-4b/)
+* Cass -- [4b](https://wp.nyu.edu/hy1460/2019/09/29/ml-homework-4b/)
