@@ -12,3 +12,4 @@
 * Claire Ma -- [assignment 4b](https://wp.nyu.edu/xm572/2019/09/29/assignment-4b/)
 * Andri Kumar --[assignment 4b](https://docs.google.com/document/d/18xFifE2o_40KP_1GzqN2rXHxcnpzxMr5Ytiv5WsLvbI/edit?usp=sharing)
 * Yulin Lai --[assignment 4b](https://yulinlai.wordpress.com/2019/09/29/assignment-4b/)
+* Alison Huang --[Week 4b](https://alisonhuang.weebly.com/ml5/week-4b)
