@@ -10,4 +10,4 @@
 * Tony Xie -- [Assignment 4b](https://tony424681200.wordpress.com/)
 * james -- [04b - it's a sony fanboy](https://wp.nyu.edu/xl2616/2019/09/29/04b-its-a-sony-fanboy/)
 * Claire Ma -- [assignment 4b](https://wp.nyu.edu/xm572/2019/09/29/assignment-4b/)
-*Andri Kumar --[assignment 4b](https://docs.google.com/document/d/18xFifE2o_40KP_1GzqN2rXHxcnpzxMr5Ytiv5WsLvbI/edit?usp=sharing)
+* Andri Kumar --[assignment 4b](https://docs.google.com/document/d/18xFifE2o_40KP_1GzqN2rXHxcnpzxMr5Ytiv5WsLvbI/edit?usp=sharing)
