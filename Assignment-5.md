@@ -1,6 +1,6 @@
 ## Instructions
 1. Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA/tree/source/05_diy_neural).
-2. Complete the [assignment as described on the Session 4 page](https://github.com/ml5js/Intro-ML-Arts-IMA/blob/source/05_diy_neural/README.md#assignment-5-due-sunday-october-6-at-6pm). Link to your blog post and p5.js sketch! --  ***Due Sunday, October 6 at 6pm***
+2. Complete the [assignment as described on the Session 5 page](https://github.com/ml5js/Intro-ML-Arts-IMA/blob/source/05_diy_neural/README.md#assignment-5-due-sunday-october-6-at-6pm). Link to your blog post and p5.js sketch! --  ***Due Sunday, October 6 at 6pm***
 
 ## Post your work
 * Name -- [post title](post url), [sketch title](sketch url)
