@@ -8,6 +8,10 @@
 * [map() video tutorial](https://youtu.be/nicMAoW6u1g)
 * [lerp() video tutorial](https://youtu.be/8uLVnM36XUc)
 
+## p5 Sound
+* [p5 sound reference](https://p5js.org/reference/#/libraries/p5.sound)
+* [p5 sound video tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+
 ## HTML / CSS / p5.dom.js
 * [Tutorial: Beyond the Canvas, using p5.dom](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 * [Tutorial: Intro to HTML/CSS basics](https://github.com/ITPNYU/ICM-2018/wiki/Intro-to-HTML-and-CSS)
