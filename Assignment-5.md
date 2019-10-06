@@ -9,3 +9,5 @@
 * Andri Kumar-- [Week 5 assignment](intro-to-machine-learning), [SadJ-BHappyJB](https://editor.p5js.org/andrikumar/sketches/L3YyJlJ1T)
 * Jeremy Chen -- [W5](https://spark.adobe.com/page/z4BQvhR9rz1Mu/), [circles](https://editor.p5js.org/jeremycricchus@gmail.com/sketches/Mxs9qeXRg)
 * Heather Kim -- [Week 5 Assignment](https://medium.com/heathers-ima-blog/assignment-5-6ba5f328eb76), [Real Face](https://editor.p5js.org/kimhy1031/sketches/2Rp71G5hi)
+* Carol -- [W5](https://wp.nyu.edu/carolavatarwk1/face-brush/), [sketch](https://editor.p5js.org/CarolWang/sketches/aggoEU6GX)
+
