@@ -16,4 +16,4 @@
 * Robert -- [Assignment 5](https://wp.nyu.edu/robertml/10-6-homework/),[nose improve](https://editor.p5js.org/zy1133/sketches/gX8wrWqBr),[emoji with posenet](https://editor.p5js.org/zy1133/sketches/VJrsX7B_H),
 * Alison Huang -- [Week 5](https://alisonhuang.weebly.com/ml5/week-5),[letters to face track position](https://editor.p5js.org/ach549@nyu.edu/sketches/WcWuPxb3b)
 * Peiling Jiang -- [Assignment 5](https://blog.jpl.design/posts/machine-learning-for-the-arts/dancing-glow/), [Dancing Glow](https://editor.p5js.org/peilingjiang/sketches/hg8ecxUTS)
-* Jasmine Sun -- [Week 5 Assignment](https://wp.nyu.edu/machinelearningjasmine/2019/10/07/hw-5b/)
+* Jasmine Sun -- [Week 5 Assignment](https://wp.nyu.edu/machinelearningjasmine/2019/10/07/hw-5b/), [MuscleMuscle](https://editor.p5js.org/Jasmine/sketches/TJrelnPA_)
