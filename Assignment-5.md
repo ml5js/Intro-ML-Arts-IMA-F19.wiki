@@ -6,6 +6,7 @@
 * Name -- [post title](post url), [sketch title](sketch url)
 * Tony -- [Assignment 5](tony424681200.wordpress.com), [sketch title](https://editor.p5js.org/rala_nice/sketches/t2d0lKGmG)
 * Yulin Lai-- [Week 5 assignment](https://yulinlai.wordpress.com/2019/10/06/week-5-short-response-to-rebecca-fiebrink-a-face-tracking-coding-design/), [Vitas Wannabe](https://editor.p5js.org/Yulin/sketches/V7WQiNXfy)
+* Angelo Tiu -- [Mood Ring](http://wp.nyu.edu/tisch-lactoseintolerance/2019/10/07/intro-to-ml-week-5/)[Mood_Ring](https://editor.p5js.org/butterbaby4427/sketches/e_Akz-SDi)
 * Andri Kumar-- [Week 5 assignment](intro-to-machine-learning), [SadJ-BHappyJB](https://editor.p5js.org/andrikumar/sketches/L3YyJlJ1T)
 * Jeremy Chen -- [W5](https://spark.adobe.com/page/z4BQvhR9rz1Mu/), [circles](https://editor.p5js.org/jeremycricchus@gmail.com/sketches/Mxs9qeXRg)
 * Heather Kim -- [Week 5 Assignment](https://medium.com/heathers-ima-blog/assignment-5-6ba5f328eb76), [Real Face](https://editor.p5js.org/kimhy1031/sketches/2Rp71G5hi)
