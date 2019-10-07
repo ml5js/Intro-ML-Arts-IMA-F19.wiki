@@ -12,3 +12,4 @@
 * Carol -- [W5](https://wp.nyu.edu/carolavatarwk1/face-brush/), [sketch](https://editor.p5js.org/CarolWang/sketches/aggoEU6GX)
 * james -- [05 - the cake is a lie](http://wp.nyu.edu/xl2616/2019/10/06/05-the-cake-is-a-lie/), [hey brain](https://editor.p5js.org/carrefinho/sketches/_VxJsfIDD)
 * Amin Ali -- [Assignment 5](http://wp.nyu.edu/aaa1072/2019/10/06/assignment-5/), [Regression Osc](https://editor.p5js.org/meanoo/sketches/itkBO7Hgr)
+* Robert -- [Assignment 5](https://wp.nyu.edu/robertml/10-6-homework/)
