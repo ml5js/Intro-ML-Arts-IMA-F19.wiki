@@ -18,3 +18,4 @@
 * Peiling Jiang -- [Assignment 5](https://blog.jpl.design/posts/machine-learning-for-the-arts/dancing-glow/), [Dancing Glow](https://editor.p5js.org/peilingjiang/sketches/hg8ecxUTS)
 * Jasmine Sun -- [Week 5 Assignment](https://wp.nyu.edu/machinelearningjasmine/2019/10/07/hw-5b/), [MuscleMuscle](https://editor.p5js.org/Jasmine/sketches/TJrelnPA_)
 * Ethan Printz -- [Assignment 5](https://ethanprintz.com/MachineLearningForArt/Assignment5/)
+* Xinda Ma -- [Assignment 5](https://editor.p5js.org/ClaireMa/sketches/iWOqXCm_j)
