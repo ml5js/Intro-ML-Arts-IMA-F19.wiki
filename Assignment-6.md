@@ -10,3 +10,4 @@
 * Robert-- [week 6](https://wp.nyu.edu/robertml/week-6/), [posenet+emoji](https://editor.p5js.org/zy1133/sketches/VJrsX7B_H)
 * Amin Ali -- [Assignment 6](https://wp.nyu.edu/aaa1072/2019/10/14/assignment-6/), [sketch title](https://wp.nyu.edu/aaa1072/2019/10/14/assignment-6/)
 * Claire Ma -- [Assignment 6](https://wp.nyu.edu/xm572/2019/10/14/assignment-6/), [Sketch](https://editor.p5js.org/ClaireMa/sketches/iWOqXCm_j)
+* Peiling -- [Dancing Glow 2](https://blog.jpl.design/posts/machine-learning-for-the-arts/dancing-glow/#save-and-upload), [Sketch](https://editor.p5js.org/peilingjiang/full/YPajZ2pZn)
