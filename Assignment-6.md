@@ -4,3 +4,4 @@
 
 ## Post your work
 * Name -- [post title](post url), [sketch title](sketch url)
+* Carol -- [6](https://wp.nyu.edu/carolavatarwk1/assignment-6/), [sketch](https://editor.p5js.org/CarolWang/sketches/aggoEU6GX)
