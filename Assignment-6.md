@@ -5,3 +5,4 @@
 ## Post your work
 * Name -- [post title](post url), [sketch title](sketch url)
 * Carol -- [6](https://wp.nyu.edu/carolavatarwk1/assignment-6/), [sketch](https://editor.p5js.org/CarolWang/sketches/aggoEU6GX)
+* james -- [06 - it's high noon](https://wp.nyu.edu/xl2616/2019/10/14/06-its-high-noon/), [very disturbing face recognition that doesn't work](https://editor.p5js.org/carrefinho/sketches/4tRJCPGwJ)
