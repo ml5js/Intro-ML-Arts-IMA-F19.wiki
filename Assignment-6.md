@@ -16,3 +16,4 @@
 * Yulin Lai -- [Assignment 6](https://yulinlai.wordpress.com/2019/10/15/week-6/), [Sketch](https://editor.p5js.org/Yulin/sketches/V7WQiNXfy)
 * Heather Kim -- [Assignment 6](https://medium.com/heathers-ima-blog/assignment-6-6d1aaf2451df), [Sketch](https://editor.p5js.org/kimhy1031/sketches/nOu_4XW4O)
 * Jasmine Sun --  [人言可畏 word kills](https://wp.nyu.edu/machinelearningjasmine/2019/10/14/week-6-cnn/),[p5 sketch](https://editor.p5js.org/Jasmine/sketches/0x86bLOVC)
+* Jeremy Chen -- [post](https://spark.adobe.com/page/z4BQvhR9rz1Mu/), [sketch]()
