@@ -10,7 +10,7 @@
 * Robert-- [week 6](https://wp.nyu.edu/robertml/week-6/), [posenet+emoji](https://editor.p5js.org/zy1133/sketches/VJrsX7B_H)
 * Amin Ali -- [Assignment 6](https://wp.nyu.edu/aaa1072/2019/10/14/assignment-6/), [sketch title](https://wp.nyu.edu/aaa1072/2019/10/14/assignment-6/)
 * Claire Ma -- [Assignment 6](https://wp.nyu.edu/xm572/2019/10/14/assignment-6/), [Sketch](https://editor.p5js.org/ClaireMa/sketches/iWOqXCm_j)
-* Peiling -- [Dancing Glow 2](https://blog.jpl.design/posts/machine-learning-for-the-arts/dancing-glow/#save-and-upload), [Sketch](https://editor.p5js.org/peilingjiang/full/YPajZ2pZn)
+* Peiling -- [Dancing Glow 2](https://blog.jpl.design/posts/machine-learning-for-the-arts/dancing-glow/#save-and-upload), [Sketch](https://editor.p5js.org/peilingjiang/full/YPajZ2pZn), [knowSound (in-progress)](https://blog.jpl.design/posts/machine-learning-for-the-arts/knowsound/)
 * Tony Xie -- [Assignment 6](https://tony424681200.wordpress.com/), [Sketch](https://editor.p5js.org/rala_nice/sketches/t84EAQ-DZ)
 * Andri Kumar -- [Assignment 6](https://docs.google.com/document/d/16LtkeS6-h-FqZDtHkyIWz9E8d6YzHzAyMNUziQGErmw/edit?usp=sharing), [Sketch](https://editor.p5js.org/andrikumar/sketches/IZvBkDyXh)
 * Yulin Lai -- [Assignment 6](https://yulinlai.wordpress.com/2019/10/15/week-6/), [Sketch](https://editor.p5js.org/Yulin/sketches/V7WQiNXfy)
