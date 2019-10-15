@@ -6,7 +6,7 @@
 * Name -- [post title](post url), [sketch title](sketch url)
 * Carol -- [6](https://wp.nyu.edu/carolavatarwk1/assignment-6/), [sketch](https://editor.p5js.org/CarolWang/sketches/aggoEU6GX)
 * james -- [06 - it's high noon](https://wp.nyu.edu/xl2616/2019/10/14/06-its-high-noon/), [very disturbing face recognition that doesn't work](https://editor.p5js.org/carrefinho/sketches/4tRJCPGwJ)
-* angelo -- [06](http://wp.nyu.edu/tisch-lactoseintolerance/2019/10/14/assignment-6-10-14-19/),[06](https://editor.p5js.org/butterbaby4427/sketches/YipLDnoBS)
+* angelo -- [06](http://wp.nyu.edu/tisch-lactoseintolerance/2019/10/14/assignment-6-10-14-19/),[06](https://editor.p5js.org/butterbaby4427/sketches/e_Akz-SDi)
 * Robert-- [week 6](https://wp.nyu.edu/robertml/week-6/), [posenet+emoji](https://editor.p5js.org/zy1133/sketches/VJrsX7B_H)
 * Amin Ali -- [Assignment 6](https://wp.nyu.edu/aaa1072/2019/10/14/assignment-6/), [sketch title](https://wp.nyu.edu/aaa1072/2019/10/14/assignment-6/)
 * Claire Ma -- [Assignment 6](https://wp.nyu.edu/xm572/2019/10/14/assignment-6/), [Sketch](https://editor.p5js.org/ClaireMa/sketches/iWOqXCm_j)
