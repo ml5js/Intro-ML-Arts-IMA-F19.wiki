@@ -11,4 +11,4 @@
 * Amin Ali -- [Assignment 6](https://wp.nyu.edu/aaa1072/2019/10/14/assignment-6/), [sketch title](https://wp.nyu.edu/aaa1072/2019/10/14/assignment-6/)
 * Claire Ma -- [Assignment 6](https://wp.nyu.edu/xm572/2019/10/14/assignment-6/), [Sketch](https://editor.p5js.org/ClaireMa/sketches/iWOqXCm_j)
 * Peiling -- [Dancing Glow 2](https://blog.jpl.design/posts/machine-learning-for-the-arts/dancing-glow/#save-and-upload), [Sketch](https://editor.p5js.org/peilingjiang/full/YPajZ2pZn)
-* Tony Xie -- [Assignment 6](https://tony424681200.wordpress.com/165/), [Sketch](https://editor.p5js.org/rala_nice/sketches/t84EAQ-DZ)
+* Tony Xie -- [Assignment 6](https://tony424681200.wordpress.com/), [Sketch](https://editor.p5js.org/rala_nice/sketches/t84EAQ-DZ)
