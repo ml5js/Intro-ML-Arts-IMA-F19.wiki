@@ -12,3 +12,4 @@
 * Claire Ma -- [Assignment 6](https://wp.nyu.edu/xm572/2019/10/14/assignment-6/), [Sketch](https://editor.p5js.org/ClaireMa/sketches/iWOqXCm_j)
 * Peiling -- [Dancing Glow 2](https://blog.jpl.design/posts/machine-learning-for-the-arts/dancing-glow/#save-and-upload), [Sketch](https://editor.p5js.org/peilingjiang/full/YPajZ2pZn)
 * Tony Xie -- [Assignment 6](https://tony424681200.wordpress.com/), [Sketch](https://editor.p5js.org/rala_nice/sketches/t84EAQ-DZ)
+* Andri Kumar -- [Assignment 6](https://docs.google.com/document/d/16LtkeS6-h-FqZDtHkyIWz9E8d6YzHzAyMNUziQGErmw/edit?usp=sharing), [Sketch](https://editor.p5js.org/andrikumar/sketches/IZvBkDyXh)
