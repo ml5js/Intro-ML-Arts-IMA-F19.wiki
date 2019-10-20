@@ -10,3 +10,4 @@
 * Carol-- [Post](https://wp.nyu.edu/carolavatarwk1/melody-visualization/), [Melody Visualization](https://editor.p5js.org/CarolWang/sketches/fVR0ObALS)
 * Claire-- [Post](https://wp.nyu.edu/xm572/2019/10/20/mario-melody-generator/), [Melody game](https://editor.p5js.org/ClaireMa/sketches/IZVCcP5gw)
 * Amin Ali -- [Oct 20](https://wp.nyu.edu/aaa1072/2019/10/20/oct-20th/),[Abstract Cat](https://editor.p5js.org/meanoo/sketches/YQ4oPGVs2)
+* Peiling Jiang -- [Hemingway Meets Fitzgerald](https://blog.jpl.design/posts/machine-learning-for-the-arts/hemingway-meets-fitzgerald/), [Code](https://github.com/peilingjiang/ima-courses/tree/master/f19-ml-art/hemingway-meets-fitzgerald)
