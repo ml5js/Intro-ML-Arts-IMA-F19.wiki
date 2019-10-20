@@ -8,3 +8,4 @@
 * Andri -- [Documentation](https://docs.google.com/document/d/1cjTYM18xoCaTHucrc30L-k7601LICdXv6KTT2LzkkHg/edit?usp=sharing), [Broken SketchRNN project 1](https://editor.p5js.org/andrikumar/sketches/RsRBjpxbO), [Working SketchRNN project 2](https://editor.p5js.org/andrikumar/sketches/fbrqABgN9)
 * Yulin-- [week7](https://yulinlai.wordpress.com/2019/10/20/week-7-musicrnn-magenta-js-melody-visualization/), [melody visualization(not quite working as always)](https://editor.p5js.org/Yulin/sketches/EyQ2taV2U)
 * Carol-- [Post](https://wp.nyu.edu/carolavatarwk1/melody-visualization/), [Melody Visualization](https://editor.p5js.org/CarolWang/sketches/fVR0ObALS)
+* Claire-- [Post](https://wp.nyu.edu/xm572/2019/10/20/mario-melody-generator/), [Melody game](https://editor.p5js.org/ClaireMa/sketches/IZVCcP5gw)
