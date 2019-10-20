@@ -6,4 +6,4 @@
 * Name -- [post title](post url), [sketch title](sketch url)
 * Tony -- [Assignment 7](https://tony424681200.wordpress.com/2019/10/19/speechd-sketchrnn/), [SpeechD SketchRNN](https://editor.p5js.org/rala_nice/sketches/xd9U3jfhk)
 * Andri -- [Documentation](https://docs.google.com/document/d/1cjTYM18xoCaTHucrc30L-k7601LICdXv6KTT2LzkkHg/edit?usp=sharing), [Broken SketchRNN project 1](https://editor.p5js.org/andrikumar/sketches/RsRBjpxbO), [Working SketchRNN project 2](https://editor.p5js.org/andrikumar/sketches/fbrqABgN9)
-* Yulin-- [week7](https://yulinlai.wordpress.com/2019/10/20/week-7-musicrnn-magenta-js-melody-visualization/), [melody visualization](https://editor.p5js.org/Yulin/sketches/EyQ2taV2U)
+* Yulin-- [week7](https://yulinlai.wordpress.com/2019/10/20/week-7-musicrnn-magenta-js-melody-visualization/), [melody visualization(not quite working as always)](https://editor.p5js.org/Yulin/sketches/EyQ2taV2U)
