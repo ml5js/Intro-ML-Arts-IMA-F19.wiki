@@ -5,3 +5,4 @@
 ## Post your work
 * Name -- [post title](post url), [sketch title](sketch url)
 * Tony -- [Assignment 7](https://tony424681200.wordpress.com/2019/10/19/speechd-sketchrnn/), [SpeechD SketchRNN](https://editor.p5js.org/rala_nice/sketches/xd9U3jfhk)
+* Tony -- [Documentation](https://docs.google.com/document/d/1cjTYM18xoCaTHucrc30L-k7601LICdXv6KTT2LzkkHg/edit?usp=sharing), [Broken SketchRNN project 1](https://editor.p5js.org/andrikumar/sketches/RsRBjpxbO), [Working SketchRNN project 2](https://editor.p5js.org/andrikumar/sketches/fbrqABgN9)
