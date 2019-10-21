@@ -16,3 +16,4 @@
 * Robert- [07](https://wp.nyu.edu/robertml/synthesizer-with-sketch-rnn/), [synthesizer with sketch rnn](https://editor.p5js.org/zy1133/sketches/M5gdtWcbk)
 * Alison -- [Week 6](https://alisonhuang.weebly.com/ml5/week-6), [sketchrnn](https://editor.p5js.org/ach549@nyu.edu/sketches/0aftHHCeJ)
 * Heather -- [Assignment 7](https://medium.com/@heatherkim_75557/assignment-7-140fac655f6b), [Cat and a table](https://editor.p5js.org/kimhy1031/sketches/wKGf8Rd9s)
+* Jeremy -- [post](https://spark.adobe.com/page/z4BQvhR9rz1Mu/), [sketch](https://editor.p5js.org/jeremycricchus@gmail.com/sketches/F5vas3E26)
