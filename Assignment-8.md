@@ -1,0 +1,6 @@
+## Instructions
+1. Review [Session 8 materials](https://github.com/ml5js/Intro-ML-Arts-IMA/tree/source/08_rnn_training).
+2. Complete the [assignment as described on the Session 8 page](https://github.com/ml5js/Intro-ML-Arts-IMA/blob/source/08_rnn_training/README.md#assignment-due-sunday-oct-27-6pm). Link to your blog post and any other related material (data files, trained model, p5.js sketch, etc) --  ***Due Sunday, October 27 at 6pm***
+
+## Post your work
+* Name -- [post title](post url), [p5 sketch](sketch url), etc.
