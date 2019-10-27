@@ -4,4 +4,4 @@
 
 ## Post your work
 * Name -- [post title](post url), [p5 sketch](sketch url), etc.
-* Tony -- [Assignment8](tony424681200.wordpress.com), [LSTM](http://tx472.itp.io/denial/)
+* Tony -- [Assignment8](https://tony424681200.wordpress.com), [LSTM](http://tx472.itp.io/denial/)
