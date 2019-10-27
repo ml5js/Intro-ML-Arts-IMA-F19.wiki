@@ -6,3 +6,4 @@
 * Name -- [post title](post url), [p5 sketch](sketch url), etc.
 * Tony -- [Assignment8](https://tony424681200.wordpress.com), [LSTM](http://tx472.itp.io/denial/)
 * Claire -- [Assignment8](https://wp.nyu.edu/xm572/2019/10/27/assignment-8/)
+* james -- [08 - unintelligible](https://wp.nyu.edu/xl2616/2019/10/27/08-unintelligible/), [tweeter](http://xl2616.itp.io/itml-10-generate/)
