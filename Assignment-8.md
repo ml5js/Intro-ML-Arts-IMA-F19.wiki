@@ -9,3 +9,4 @@
 * Angelo -- [08 -- more complications](https://wp.nyu.edu/tisch-lactoseintolerance/2019/10/27/ml4a-week-8-more-complications/)
 * james -- [08 - unintelligible](https://wp.nyu.edu/xl2616/2019/10/27/08-unintelligible/), [tweeter](http://xl2616.itp.io/itml-10-generate/)
 * Yulin-- [week 8 assignment](https://yulinlai.wordpress.com/2019/10/27/week-8/)
+* Ethan-- [WTE Bot](https://ethan-node-sandbox.herokuapp.com/)
