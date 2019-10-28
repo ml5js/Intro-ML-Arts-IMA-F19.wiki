@@ -15,3 +15,4 @@
 * Amin Ali -- [Oct27](https://wp.nyu.edu/aaa1072/2019/10/28/october-27th/)
 * Heather -- [Assignment 8](https://medium.com/heathers-ima-blog/assignment-8-d847b16b64f6)
 * Robert -- [week 8](https://wp.nyu.edu/robertml/week-8/)
+* Carol -- [week 8](https://wp.nyu.edu/carolavatarwk1/charrnn/)
