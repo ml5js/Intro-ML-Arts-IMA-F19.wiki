@@ -17,4 +17,4 @@
 * Robert -- [week 8](https://wp.nyu.edu/robertml/week-8/)
 * Carol -- [week 8](https://wp.nyu.edu/carolavatarwk1/charrnn/)
 * Jasmine -- [8](https://wp.nyu.edu/machinelearningjasmine/2019/10/28/week8/)
-* Peiling -- [Two Tales of One City](https://blog.jpl.design/posts/machine-learning-for-the-arts/two-tales-of-one-city/)
+* Peiling -- [Two Tales of One City](https://blog.jpl.design/posts/machine-learning-for-the-arts/two-tales-of-one-city/), [Live](http://two-tales.netlify.com)
