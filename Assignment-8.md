@@ -11,3 +11,4 @@
 * Yulin-- [week 8 assignment](https://yulinlai.wordpress.com/2019/10/27/week-8/)
 * Ethan-- [Blog Response](), [WTE Bot](https://ethan-node-sandbox.herokuapp.com/)
 * Jeremy -- [W8](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
+* Alison -- [Week 8](https://alisonhuang.weebly.com/ml5/week-8)
