@@ -18,3 +18,4 @@
 * Carol -- [week 8](https://wp.nyu.edu/carolavatarwk1/charrnn/)
 * Jasmine -- [8](https://wp.nyu.edu/machinelearningjasmine/2019/10/28/week8/)
 * Peiling -- [Two Tales of One City](https://blog.jpl.design/posts/machine-learning-for-the-arts/two-tales-of-one-city/), [Live](http://two-tales.netlify.com)
+* Andri -- [Meaning](https://docs.google.com/document/d/1HbkG5YwjPIxZVYX6ylUS2Ap89Xs6BNagA4KFhrNbQLk/edit?usp=sharing), [Live](https://andrikumar.github.io./)
