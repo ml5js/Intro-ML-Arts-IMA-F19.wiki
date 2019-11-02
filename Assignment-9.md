@@ -1,0 +1,6 @@
+## Instructions
+1. Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA/tree/source/09_runwayML).
+2. Complete the [assignment as described on the Session 9 page](https://github.com/ml5js/Intro-ML-Arts-IMA/blob/source/09_runwayML/README.md#assignment-due-sunday-nov-3-6pm). Link to your blog post. --  ***Due Sunday, Nov 3 at 6pm***
+
+## Post your work
+* Name -- [post title](post url)
