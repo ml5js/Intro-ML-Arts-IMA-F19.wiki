@@ -32,9 +32,11 @@
 
 ## HTTP Requests
 * [Julia Evans' HTTP Zine](https://jvns.ca/blog/2019/09/12/new-zine-on-http/)
+* [p5 `httpPost()` reference](https://p5js.org/reference/#/p5/httpPost)
 * [Coding Train httpPost() video](https://youtu.be/GZ2nwxhQUTU?t=883) - this is part of a project that involves writing your own node server. In this case RunwayML is our server! I've linked to the timecode that focuses on p5's `httpPost()` method.
 * [Coding Train Post with `fetch()` video](https://youtu.be/Kw5tC5nQMRY) - this part of another project and shows how to create a post request without p5.js in case you are curious.
 
 ## base64 encoding
 * [Base64](https://en.wikipedia.org/wiki/Base64)
+* [`HTMLCanvasElement.toDatalURL()` reference](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toDataURL)
 * [Coding Train video about base64 encoding](https://youtu.be/9Rhsb3GU2Iw) -- this is also from another project but covers base64 encoding of p5 canvas images.
