@@ -29,3 +29,12 @@
 ## Working outside the p5.js web editor
 * [Local Server for p5.js Wiki](https://github.com/processing/p5.js/wiki/Local-server)
 * [Coding Train 2018 Workflow Videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zu_uqEA6NqhLzKLACwU74X)
+
+## HTTP Requests
+* [Julia Evans' HTTP Zine](https://jvns.ca/blog/2019/09/12/new-zine-on-http/)
+* [Coding Train httpPost() video](https://youtu.be/GZ2nwxhQUTU?t=883) - this is part of a project that involves writing your own node server. In this case RunwayML is our server! I've linked to the timecode that focuses on p5's `httpPost()` method.
+* [Coding Train Post with `fetch()` video](https://youtu.be/Kw5tC5nQMRY) - this part of another project and shows how to create a post request without p5.js in case you are curious.
+
+## base64 encoding
+* [Base64](https://en.wikipedia.org/wiki/Base64)
+* [Coding Train video about base64 encoding](https://youtu.be/9Rhsb3GU2Iw) -- this is also from another project but covers base64 encoding of p5 canvas images.
