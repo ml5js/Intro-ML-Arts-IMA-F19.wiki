@@ -7,4 +7,4 @@
 * Tony -- [Assignment 9](https://tony424681200.wordpress.com)
 * Jasmine -- [Week9](https://wp.nyu.edu/machinelearningjasmine/2019/11/03/week9/), [p5 sketch]
 (https://editor.p5js.org/Jasmine/sketches/0aagp3aUf)
-* Tony -- [week9](https://yulinlai.wordpress.com/2019/11/03/week-9-runwayml/)
+* Yulin -- [week9](https://yulinlai.wordpress.com/2019/11/03/week-9-runwayml/)
