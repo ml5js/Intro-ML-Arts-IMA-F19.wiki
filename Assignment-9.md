@@ -5,4 +5,4 @@
 ## Post your work
 * Name -- [post title](post url)
 * Tony -- [Assignment 9](https://tony424681200.wordpress.com)
-* Jasmine -- [Week9](https://wp.nyu.edu/machinelearningjasmine/2019/11/03/week9/),[sketch](https://editor.p5js.org/Jasmine/sketches/0aagp3aUf)
+* Jasmine -- [Week9](https://wp.nyu.edu/machinelearningjasmine/2019/11/03/week9/), [p5 sketch](https://editor.p5js.org/Jasmine/sketches/0aagp3aUf)
