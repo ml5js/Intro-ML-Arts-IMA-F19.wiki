@@ -5,8 +5,7 @@
 ## Post your work
 * Name -- [post title](post url)
 * Tony -- [Assignment 9](https://tony424681200.wordpress.com)
-* Jasmine -- [Week9](https://wp.nyu.edu/machinelearningjasmine/2019/11/03/week9/), [p5 sketch]
-(https://editor.p5js.org/Jasmine/sketches/0aagp3aUf)
+* Jasmine -- [Week9](https://wp.nyu.edu/machinelearningjasmine/2019/11/03/week9/), [p5 sketch](https://editor.p5js.org/Jasmine/sketches/0aagp3aUf)
 * Yulin -- [week9](https://yulinlai.wordpress.com/2019/11/03/week-9-runwayml/)
 * Claire -- [Assignment 9](https://wp.nyu.edu/xm572/2019/11/03/assignment-9/),[sketch](https://editor.p5js.org/ClaireMa/sketches/LN5D3fyH_)
 * james -- [09 - cleared for takeoff](http://wp.nyu.edu/xl2616/2019/11/03/09-cleared-for-takeoff/)
