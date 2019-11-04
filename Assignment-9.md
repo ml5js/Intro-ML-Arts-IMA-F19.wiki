@@ -10,5 +10,5 @@
 * Yulin -- [week9](https://yulinlai.wordpress.com/2019/11/03/week-9-runwayml/)
 * Claire -- [Assignment 9](https://wp.nyu.edu/xm572/2019/11/03/assignment-9/),[sketch](https://editor.p5js.org/ClaireMa/sketches/LN5D3fyH_)
 * james -- [09 - cleared for takeoff](http://wp.nyu.edu/xl2616/2019/11/03/09-cleared-for-takeoff/)
-* Andri -- [my computer looks back at me](https://docs.google.com/document/d/1ApvGEjIlyploFGYk-4eNWssfaNMA8T6dLoOQ93i2wZU/edit?usp=sharing) and the p5sketch   [my code]
+* Andri -- [my computer looks back at me](https://docs.google.com/document/d/1ApvGEjIlyploFGYk-4eNWssfaNMA8T6dLoOQ93i2wZU/edit?usp=sharing) and the p5sketch   [my code](https://editor.p5js.org/andrikumar/sketches/T4vX35mj6)
 * Carol -- [week9](https://wp.nyu.edu/carolavatarwk1/play-with-runway/)
