@@ -15,3 +15,4 @@
 * Amin Ali -- [week9](https://wp.nyu.edu/aaa1072/2019/11/04/nov-3/)
 * Heather Kim -- [Assignment 9](https://medium.com/heathers-ima-blog/assignment-9-1748eb956be7), [cupcakes](https://editor.p5js.org/kimhy1031/sketches/BVDXRuFeg)
 * Robert -- [Assignment 9](https://wp.nyu.edu/robertml/week-9/), [3D model](https://editor.p5js.org/zy1133/sketches/5yrp-aFGy)
+* Cass --  [week9](http://wp.nyu.edu/hy1460/2019/11/04/ml-week-9/)
