@@ -10,7 +10,6 @@
 * Claire -- 
 * Angelo -- 
 * Yulin -- 
-* Peiling --
 * James -- 
 
 ## Tuesday, 11/13
@@ -22,4 +21,5 @@
 * Ethan -- 
 * Amin -- 
 * Heather -- 
+* Peiling --
 
