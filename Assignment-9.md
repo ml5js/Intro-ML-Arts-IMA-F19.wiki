@@ -17,3 +17,4 @@
 * Robert -- [Assignment 9](https://wp.nyu.edu/robertml/week-9/), [3D model](https://editor.p5js.org/zy1133/sketches/5yrp-aFGy)
 * Cass --  [week9](http://wp.nyu.edu/hy1460/2019/11/04/ml-week-9/)
 * Peiling -- [ML for Computational Design](https://blog.jpl.design/posts/machine-learning-for-the-arts/the-way-runway/)
+* Alison -- [Week 9](https://alisonhuang.weebly.com/ml5/week-9)
