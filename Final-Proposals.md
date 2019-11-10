@@ -5,7 +5,7 @@
 ## Monday, 11/11
 * Name -- [blog title](post url), [slides title](slides url)
 * Robert -- 
-* Jasmine -- [石头盒](https://wp.nyu.edu/machinelearningjasmine/2019/11/10/%e7%9f%b3%e5%a4%b4%e7%9b%92/)，（i dont want to be spoiler so the slides would be posted after i showed the class )
+* Jasmine -- [石头盒](https://wp.nyu.edu/machinelearningjasmine/2019/11/10/%e7%9f%b3%e5%a4%b4%e7%9b%92/)，（i dont want to be spoiler so the slides would be posted after i presented in the class tomorrow)
 * Tony --[Final Project Proposal](https://tony424681200.wordpress.com/2019/11/10/emotional-scene/), [Emotional Scene](https://docs.google.com/presentation/d/1TOurLcnkOlJbSgCBJSQgGAETZEAGNyE7WKwcqXs1Yes/edit#slide=id.p)
 * Claire -- 
 * Angelo -- 
