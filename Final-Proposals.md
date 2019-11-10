@@ -9,7 +9,7 @@
 * Tony --
 * Claire -- 
 * Angelo -- 
-* Yulin -- 
+* Yulin -- [Final Project Proposal](https://yulinlai.wordpress.com/2019/11/10/final-project-proposal/), [Typing Calligraphy](https://docs.google.com/presentation/d/1o6oPmfAT20Ivksfkm8kYcyoQZovU0l0PN5sSzjKQ15Y/edit?usp=sharing)
 * James -- 
 
 ## Tuesday, 11/13
