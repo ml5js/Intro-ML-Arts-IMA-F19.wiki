@@ -7,7 +7,7 @@
 * Robert -- [Final Project Proposal](https://ziyuye.home.blog/2019/11/02/lilliput/), [Lilliput](https://docs.google.com/presentation/d/17SKmaFpaNLeWWhDw-62HC7R5CqMKBloLzYAS-0EXrlU/edit#slide=id.g6af5c22a11_0_143)
 * Jasmine -- [石头盒](https://wp.nyu.edu/machinelearningjasmine/2019/11/10/%e7%9f%b3%e5%a4%b4%e7%9b%92/)，（i dont want to be spoiler so the slides would be posted just before i presented in the class tomorrow)
 * Tony --[Final Project Proposal](https://tony424681200.wordpress.com/2019/11/10/emotional-scene/), [Emotional Scene](https://docs.google.com/presentation/d/1TOurLcnkOlJbSgCBJSQgGAETZEAGNyE7WKwcqXs1Yes/edit#slide=id.p)
-* Claire -- 
+* Claire -- [Final Project Proposal](https://wp.nyu.edu/xm572/2019/11/11/final-proposal/), [slide](https://docs.google.com/presentation/d/1FQlBwNir9nv0qoDtYFEQdO1BrlmVqZhSh3kTH6iGQ7k/edit?usp=sharing)
 * Angelo -- 
 * Yulin -- [Final Project Proposal](https://yulinlai.wordpress.com/2019/11/10/final-project-proposal/), [Typing Calligraphy](https://docs.google.com/presentation/d/1o6oPmfAT20Ivksfkm8kYcyoQZovU0l0PN5sSzjKQ15Y/edit?usp=sharing)
 * James -- 
