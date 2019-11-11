@@ -10,7 +10,7 @@
 * Claire -- [Final Project Proposal](https://wp.nyu.edu/xm572/2019/11/11/final-proposal/), [slide](https://docs.google.com/presentation/d/1FQlBwNir9nv0qoDtYFEQdO1BrlmVqZhSh3kTH6iGQ7k/edit?usp=sharing)
 * Angelo -- 
 * Yulin -- [Final Project Proposal](https://yulinlai.wordpress.com/2019/11/10/final-project-proposal/), [Typing Calligraphy](https://docs.google.com/presentation/d/1o6oPmfAT20Ivksfkm8kYcyoQZovU0l0PN5sSzjKQ15Y/edit?usp=sharing)
-* James -- 
+* James -- [way-wayback machine](https://docs.google.com/presentation/d/1oQ1c5gcL2yxIOYyT_4a62q5Oab5-o05b1eu4LnuwGf0/edit?usp=sharing)
 
 ## Tuesday, 11/13
 * Jeremy -- 
