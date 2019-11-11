@@ -9,7 +9,7 @@
 * Tony --[Final Project Proposal](https://tony424681200.wordpress.com/2019/11/10/emotional-scene/), [Emotional Scene](https://docs.google.com/presentation/d/1TOurLcnkOlJbSgCBJSQgGAETZEAGNyE7WKwcqXs1Yes/edit#slide=id.p)
 * Claire -- [Final Project Proposal](https://wp.nyu.edu/xm572/2019/11/11/final-proposal/), [slide](https://docs.google.com/presentation/d/1FQlBwNir9nv0qoDtYFEQdO1BrlmVqZhSh3kTH6iGQ7k/edit?usp=sharing)
 * Yulin -- [Final Project Proposal](https://yulinlai.wordpress.com/2019/11/10/final-project-proposal/), [Typing Calligraphy](https://docs.google.com/presentation/d/1o6oPmfAT20Ivksfkm8kYcyoQZovU0l0PN5sSzjKQ15Y/edit?usp=sharing)
-* James -- [way-wayback machine](https://docs.google.com/presentation/d/1oQ1c5gcL2yxIOYyT_4a62q5Oab5-o05b1eu4LnuwGf0/edit?usp=sharing)
+* James -- [x0 - way-waybck machine](https://wp.nyu.edu/xl2616/2019/11/11/x0-way-wayback-machine/), [way-wayback machine](https://docs.google.com/presentation/d/1oQ1c5gcL2yxIOYyT_4a62q5Oab5-o05b1eu4LnuwGf0/edit?usp=sharing)
 
 ## Tuesday, 11/13
 * Angelo -- 
