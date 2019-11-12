@@ -18,7 +18,7 @@
 * Cass --
 * Andri --
 
-# Monday, 11/19
+## Monday, 11/19
 * Ethan -- 
 * Amin -- 
 * Heather -- 
