@@ -11,7 +11,7 @@
 * James -- [x0 - way-waybck machine](https://wp.nyu.edu/xl2616/2019/11/11/x0-way-wayback-machine/), [way-wayback machine](https://docs.google.com/presentation/d/1oQ1c5gcL2yxIOYyT_4a62q5Oab5-o05b1eu4LnuwGf0/edit?usp=sharing)
 
 ## Wednesday, 11/13
-* Alison -- 
+* Alison -- [Final Proposal ml5](https://docs.google.com/presentation/d/1QYJylLXnp4NQzWRCE6jpuJgpVi-ExEKkbsZb2zKBPOg/edit?usp=sharing)[Final Proposal](https://alisonhuang.weebly.com/ml5/final-proposal)
 * Cass --[final](https://docs.google.com/presentation/d/1EbxT5ItDlrRGFfuipv_3-Oj_OGXZRisYmgxnDXak0cU/edit?usp=sharing)
 * Andri -- [Final Project Proposal](https://docs.google.com/document/d/1B-0SmVzDjGqAyV7o70ldRfb31E_0QVxwuSmanBGpX40/edit?usp=sharing), [meet AndriML](https://docs.google.com/presentation/d/1CxN0t5TW91Z5ooWnh1pcHXs2HUBgyis8eJTAtUeqOIU/edit?usp=sharing)
 * Ethan -- [Albus](https://docs.google.com/presentation/d/1c_3ts9jvi6ho45irhxXdcK7hPDWP41-Kx9g51fXhPlw/edit?usp=sharing)
