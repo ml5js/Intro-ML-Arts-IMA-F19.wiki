@@ -14,7 +14,7 @@
 * Jeremy -- 
 * Alison -- 
 * Cass --
-* Andri --
+* Andri -- [Final Project Proposal](https://docs.google.com/document/d/1B-0SmVzDjGqAyV7o70ldRfb31E_0QVxwuSmanBGpX40/edit?usp=sharing), [meet AndriML](https://docs.google.com/presentation/d/1CxN0t5TW91Z5ooWnh1pcHXs2HUBgyis8eJTAtUeqOIU/edit?usp=sharing)
 * Ethan -- 
 * Amin -- 
 * Heather -- 
