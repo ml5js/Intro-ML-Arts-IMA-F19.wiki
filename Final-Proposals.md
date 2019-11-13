@@ -11,7 +11,6 @@
 * James -- [x0 - way-waybck machine](https://wp.nyu.edu/xl2616/2019/11/11/x0-way-wayback-machine/), [way-wayback machine](https://docs.google.com/presentation/d/1oQ1c5gcL2yxIOYyT_4a62q5Oab5-o05b1eu4LnuwGf0/edit?usp=sharing)
 
 ## Wednesday, 11/13
-* Jeremy -- 
 * Alison -- 
 * Cass --
 * Andri -- [Final Project Proposal](https://docs.google.com/document/d/1B-0SmVzDjGqAyV7o70ldRfb31E_0QVxwuSmanBGpX40/edit?usp=sharing), [meet AndriML](https://docs.google.com/presentation/d/1CxN0t5TW91Z5ooWnh1pcHXs2HUBgyis8eJTAtUeqOIU/edit?usp=sharing)
@@ -21,6 +20,7 @@
 * Jasmine -- [石头盒](https://wp.nyu.edu/machinelearningjasmine/2019/11/10/%e7%9f%b3%e5%a4%b4%e7%9b%92/)，（i dont want to be spoiler so the slides would be posted just before i presented in the class tomorrow)
 
 ## Monday, 11/19
+* Jeremy -- 
 * Angelo -- 
 * Carol -- 
 * Peiling --
