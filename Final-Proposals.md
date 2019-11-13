@@ -17,7 +17,7 @@
 * Andri -- [Final Project Proposal](https://docs.google.com/document/d/1B-0SmVzDjGqAyV7o70ldRfb31E_0QVxwuSmanBGpX40/edit?usp=sharing), [meet AndriML](https://docs.google.com/presentation/d/1CxN0t5TW91Z5ooWnh1pcHXs2HUBgyis8eJTAtUeqOIU/edit?usp=sharing)
 * Ethan -- 
 * Amin -- [Final Proposal](https://wp.nyu.edu/aaa1072/2019/11/13/final-proposal/),[Final Proposal](https://docs.google.com/presentation/d/1rcGMKejlk-d6GqlaitWJKpqAmKk9J5Tzoq02REycf74/edit)
-* Heather -- 
+* Heather -- [Final Project Proposal](https://medium.com/heathers-ima-blog/final-project-proposal-e6113be9894), [Slides](https://docs.google.com/presentation/d/1siPTrp7TWe8MelP18NjECoQMLmx87GGpxfgcAdK3LqA/edit?usp=sharing)
 * Jasmine -- [石头盒](https://wp.nyu.edu/machinelearningjasmine/2019/11/10/%e7%9f%b3%e5%a4%b4%e7%9b%92/)，（i dont want to be spoiler so the slides would be posted just before i presented in the class tomorrow)
 
 ## Monday, 11/19
