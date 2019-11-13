@@ -12,7 +12,7 @@
 
 ## Wednesday, 11/13
 * Alison -- 
-* Cass --
+* Cass --[final](https://docs.google.com/presentation/d/1EbxT5ItDlrRGFfuipv_3-Oj_OGXZRisYmgxnDXak0cU/edit?usp=sharing)
 * Andri -- [Final Project Proposal](https://docs.google.com/document/d/1B-0SmVzDjGqAyV7o70ldRfb31E_0QVxwuSmanBGpX40/edit?usp=sharing), [meet AndriML](https://docs.google.com/presentation/d/1CxN0t5TW91Z5ooWnh1pcHXs2HUBgyis8eJTAtUeqOIU/edit?usp=sharing)
 * Ethan -- [Albus](https://docs.google.com/presentation/d/1c_3ts9jvi6ho45irhxXdcK7hPDWP41-Kx9g51fXhPlw/edit?usp=sharing)
 * Amin -- [Final Proposal](https://wp.nyu.edu/aaa1072/2019/11/13/final-proposal/),[Final Proposal](https://docs.google.com/presentation/d/1rcGMKejlk-d6GqlaitWJKpqAmKk9J5Tzoq02REycf74/edit)
