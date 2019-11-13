@@ -13,7 +13,6 @@
 ## Wednesday, 11/13
 * Angelo -- 
 * Jeremy -- 
-* Carol -- 
 * Alison -- 
 * Cass --
 * Andri --
@@ -24,4 +23,5 @@
 * Jasmine -- [石头盒](https://wp.nyu.edu/machinelearningjasmine/2019/11/10/%e7%9f%b3%e5%a4%b4%e7%9b%92/)，（i dont want to be spoiler so the slides would be posted just before i presented in the class tomorrow)
 
 ## Monday, 11/19
+* Carol -- 
 
