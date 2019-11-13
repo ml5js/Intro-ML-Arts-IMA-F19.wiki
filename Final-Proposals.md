@@ -14,7 +14,7 @@
 * Alison -- [Final Proposal ml5](https://docs.google.com/presentation/d/1QYJylLXnp4NQzWRCE6jpuJgpVi-ExEKkbsZb2zKBPOg/edit?usp=sharing)[Final Proposal](https://alisonhuang.weebly.com/ml5/final-proposal)
 * Cass --[final](https://docs.google.com/presentation/d/1EbxT5ItDlrRGFfuipv_3-Oj_OGXZRisYmgxnDXak0cU/edit?usp=sharing)
 * Andri -- [Final Project Proposal](https://docs.google.com/document/d/1B-0SmVzDjGqAyV7o70ldRfb31E_0QVxwuSmanBGpX40/edit?usp=sharing), [meet AndriML](https://docs.google.com/presentation/d/1CxN0t5TW91Z5ooWnh1pcHXs2HUBgyis8eJTAtUeqOIU/edit?usp=sharing)
-* Ethan -- [Final Project Proposal](https://docs.google.com/document/d/1UvKHoMwgT1dTsf3OMRNpFua-G1xB14Q_hphMEL-T9Gc/edit?usp=sharing),[Albus](https://docs.google.com/presentation/d/1c_3ts9jvi6ho45irhxXdcK7hPDWP41-Kx9g51fXhPlw/edit?usp=sharing)
+* Ethan -- [Final Project Proposal](https://docs.google.com/document/d/1UvKHoMwgT1dTsf3OMRNpFua-G1xB14Q_hphMEL-T9Gc/edit?usp=sharing), [Albus](https://docs.google.com/presentation/d/1c_3ts9jvi6ho45irhxXdcK7hPDWP41-Kx9g51fXhPlw/edit?usp=sharing)
 * Amin -- [Final Proposal](https://wp.nyu.edu/aaa1072/2019/11/13/final-proposal/),[Final Proposal](https://docs.google.com/presentation/d/1rcGMKejlk-d6GqlaitWJKpqAmKk9J5Tzoq02REycf74/edit)
 * Jasmine -- [石](https://wp.nyu.edu/machinelearningjasmine/2019/11/10/%e7%9f%b3%e5%a4%b4%e7%9b%92/)，[ppt](https://docs.google.com/presentation/d/1Ts-8l8ttIU6cqXMF65EYkzK-6LzqBawJnRWeIYofslA/edit?usp=sharing)
 ## Monday, 11/19
