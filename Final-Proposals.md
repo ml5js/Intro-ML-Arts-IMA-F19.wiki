@@ -19,7 +19,7 @@
 * Jasmine -- [石](https://wp.nyu.edu/machinelearningjasmine/2019/11/10/%e7%9f%b3%e5%a4%b4%e7%9b%92/)，[ppt](https://docs.google.com/presentation/d/1Ts-8l8ttIU6cqXMF65EYkzK-6LzqBawJnRWeIYofslA/edit?usp=sharing)
 ## Monday, 11/19
 * Heather -- [Final Project Proposal](https://medium.com/heathers-ima-blog/final-project-proposal-e6113be9894), [Slides](https://docs.google.com/presentation/d/1siPTrp7TWe8MelP18NjECoQMLmx87GGpxfgcAdK3LqA/edit?usp=sharing)
-* Jeremy -- 
+* Jeremy -- [Proposal sketch](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * Angelo -- 
 * Carol -- 
 * Peiling --
