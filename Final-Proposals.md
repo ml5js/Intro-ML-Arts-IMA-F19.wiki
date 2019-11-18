@@ -21,7 +21,7 @@
 ## Monday, 11/18
 * Heather -- [Final Project Proposal](https://medium.com/heathers-ima-blog/final-project-proposal-e6113be9894), [Slides](https://docs.google.com/presentation/d/1siPTrp7TWe8MelP18NjECoQMLmx87GGpxfgcAdK3LqA/edit?usp=sharing)
 * Jeremy -- [Proposal sketch](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
-* Angelo -- 
+* Angelo -- [proposal](C:\Users\ITPMIC~1\AppData\Local\Temp\PRODUCT_NAME_UNKNOWN_CrashDumpPRODUCT_VERSION_MAJOR_UNKNOWN-PRODUCT_VERSION_MINOR_UNKNOWN-2019-11-18--10-38-42_.dmp)
 * Carol -- [Proposal](https://docs.google.com/presentation/d/1AmAKbzdjpv-RvsAfWmWPU3ak1KoWlFvnGiJU0LDUj1k/edit?usp=sharing)
 * Peiling -- [FD Proposal](https://blog.jpl.design/posts/machine-learning-for-the-arts/finger-dance/)
 
