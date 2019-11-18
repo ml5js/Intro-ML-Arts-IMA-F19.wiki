@@ -17,7 +17,8 @@
 * Ethan -- [Final Project Proposal](https://docs.google.com/document/d/1UvKHoMwgT1dTsf3OMRNpFua-G1xB14Q_hphMEL-T9Gc/edit?usp=sharing), [Albus](https://docs.google.com/presentation/d/1c_3ts9jvi6ho45irhxXdcK7hPDWP41-Kx9g51fXhPlw/edit?usp=sharing)
 * Amin -- [Final Proposal](https://wp.nyu.edu/aaa1072/2019/11/13/final-proposal/),[Final Proposal](https://docs.google.com/presentation/d/1rcGMKejlk-d6GqlaitWJKpqAmKk9J5Tzoq02REycf74/edit)
 * Jasmine -- [石](https://wp.nyu.edu/machinelearningjasmine/2019/11/10/%e7%9f%b3%e5%a4%b4%e7%9b%92/)，[ppt](https://docs.google.com/presentation/d/1Ts-8l8ttIU6cqXMF65EYkzK-6LzqBawJnRWeIYofslA/edit?usp=sharing)
-## Monday, 11/19
+
+## Monday, 11/18
 * Heather -- [Final Project Proposal](https://medium.com/heathers-ima-blog/final-project-proposal-e6113be9894), [Slides](https://docs.google.com/presentation/d/1siPTrp7TWe8MelP18NjECoQMLmx87GGpxfgcAdK3LqA/edit?usp=sharing)
 * Jeremy -- [Proposal sketch](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * Angelo -- 
