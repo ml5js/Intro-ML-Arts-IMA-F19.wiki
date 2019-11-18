@@ -22,5 +22,5 @@
 * Jeremy -- [Proposal sketch](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * Angelo -- 
 * Carol -- [Proposal](https://docs.google.com/presentation/d/1AmAKbzdjpv-RvsAfWmWPU3ak1KoWlFvnGiJU0LDUj1k/edit?usp=sharing)
-* Peiling --
+* Peiling -- [FD Proposal](https://blog.jpl.design/posts/machine-learning-for-the-arts/finger-dance/)
 
