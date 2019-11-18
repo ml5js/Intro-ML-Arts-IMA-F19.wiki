@@ -21,6 +21,6 @@
 * Heather -- [Final Project Proposal](https://medium.com/heathers-ima-blog/final-project-proposal-e6113be9894), [Slides](https://docs.google.com/presentation/d/1siPTrp7TWe8MelP18NjECoQMLmx87GGpxfgcAdK3LqA/edit?usp=sharing)
 * Jeremy -- [Proposal sketch](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * Angelo -- 
-* Carol -- 
+* Carol -- [Proposal](https://docs.google.com/presentation/d/1AmAKbzdjpv-RvsAfWmWPU3ak1KoWlFvnGiJU0LDUj1k/edit?usp=sharing)
 * Peiling --
 
