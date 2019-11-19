@@ -9,6 +9,7 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 * 11:00 - Jasmine
 * 11:10 - Cass
 * 11:20 - 
+* 11:30 - 
 
 ### Lydia
 * 10:30 - Andri
@@ -17,7 +18,7 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 * 11:00 - Amin, Angelo
 * 11:10 - Yulin
 * 11:20 - 
-
+* 11:30 - 
 
 ### Joey
 * 10:30 - Ethan
@@ -26,6 +27,7 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 * 11:00 - Jeremy
 * 11:10 - Claire
 * 11:20 - 
+* 11:30 - 
 
 ### Nun (ml5.js interview)
 * 10:30 - 
