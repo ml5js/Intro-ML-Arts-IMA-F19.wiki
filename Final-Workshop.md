@@ -3,28 +3,28 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 ## Wednesday 11/20
 
 ### Dan
-* 10:30 - 
-* 10:40 - 
-* 10:50 - 
-* 11:00 - 
-* 11:10 - 
+* 10:30 - Carol
+* 10:40 - Robert
+* 10:50 - James
+* 11:00 - Jasmine
+* 11:10 - Cass
 * 11:20 - 
 
 ### Lydia
-* 10:30 - 
-* 10:40 - 
-* 10:50 - 
-* 11:00 - 
-* 11:10 - 
+* 10:30 - Andri
+* 10:40 - Heather
+* 10:50 - Alison
+* 11:00 - Amin, Angelo
+* 11:10 - Yulin
 * 11:20 - 
 
 
 ### Joey
-* 10:30 - 
-* 10:40 - 
-* 10:50 - 
-* 11:00 - 
-* 11:10 - 
+* 10:30 - Ethan
+* 10:40 - Tony
+* 10:50 - Peiling
+* 11:00 - Jeremy
+* 11:10 - Claire
 * 11:20 - 
 
 ### Nun (ml5.js interview)
