@@ -13,6 +13,7 @@
 
 ## Final
 * [Final Proposals](Final-Proposals)
+* [Final Workshop](Final-Workshop)
 
 ## Other
 * [p5 and other related resources](p5-resources) 
