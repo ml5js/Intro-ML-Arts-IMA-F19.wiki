@@ -43,7 +43,7 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 * 10:50 - 
 * 11:00 - 
 * 11:10 - 
-* 11:20 - 
+* 11:20 - Amin and Angelo
 
 ### Lydia
 * 10:30 - 
