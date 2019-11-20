@@ -9,7 +9,7 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 * 11:00 - Jasmine
 * 11:10 - 
 * 11:20 - 
-* 11:30 - 
+* 11:30 - Cass
 
 ### Lydia
 * 10:30 - Andri
@@ -38,7 +38,7 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 ## Monday 11/25
 
 ### Dan
-* 10:30 - Cass
+* 10:30 - 
 * 10:40 - 
 * 10:50 - 
 * 11:00 - 
