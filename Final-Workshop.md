@@ -7,7 +7,7 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 * 10:40 - Robert
 * 10:50 - James
 * 11:00 - Jasmine
-* 11:10 - Cass
+* 11:10 - 
 * 11:20 - 
 * 11:30 - 
 
@@ -38,7 +38,7 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 ## Monday 11/25
 
 ### Dan
-* 10:30 - 
+* 10:30 - Cass
 * 10:40 - 
 * 10:50 - 
 * 11:00 - 
@@ -68,4 +68,3 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 * 11:00 - 
 * 11:10 - 
 * 11:20 - 
-
