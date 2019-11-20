@@ -13,12 +13,12 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 
 ### Lydia
 * 10:30 - Andri
-* 10:40 - Heather
+* 10:40 - 
 * 10:50 - Alison
 * 11:00 - Amin, Angelo
 * 11:10 - Yulin
 * 11:20 - Claire
-* 11:30 - 
+* 11:30 - Heather
 
 ### Joey
 * 10:30 - Ethan
