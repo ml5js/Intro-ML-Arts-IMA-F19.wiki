@@ -30,10 +30,10 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 * 11:30 - 
 
 ### Nun (ml5.js interview)
-* 10:30 - 
-* 10:45 - 
-* 11:00 - 
-* 11:15 -
+* 10:30 - Peiling
+* 10:45 - Andri
+* 11:00 - Heather
+* 11:15 - Angelo
 
 ## Monday 11/25
 
