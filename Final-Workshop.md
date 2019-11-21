@@ -62,7 +62,7 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 * 11:20 - 
 
 ### Ellen
-* 10:30 - 
+* 10:30 - Heather
 * 10:40 - 
 * 10:50 - 
 * 11:00 - 
