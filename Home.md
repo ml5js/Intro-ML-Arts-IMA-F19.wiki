@@ -1,3 +1,8 @@
+## Final
+* [Final Proposals](Final-Proposals)
+* [Final Workshop](Final-Workshop)
+* [Final Testing](Final-Testing)
+
 ## Assignments
 * [Assignment 1](Assignment-1)
 * [Assignment 2a](Assignment-2a)
@@ -10,11 +15,6 @@
 * [Assignment 7](Assignment-7)
 * [Assignment 8](Assignment-8)
 * [Assignment 9](Assignment-9)
-
-## Final
-* [Final Proposals](Final-Proposals)
-* [Final Workshop](Final-Workshop)
-* [Final Testing](Final-Testing)
 
 ## Other
 * [p5 and other related resources](p5-resources) 
