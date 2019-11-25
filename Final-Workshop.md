@@ -24,10 +24,10 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 * 11:20 -
 
 ### Joey
-* 10:30 - Cass
+* 10:30 - 
 * 10:40 - Claire
 * 10:50 - James
-* 11:00 -
+* 11:00 - Cass
 * 11:10 -
 * 11:20 -
 
