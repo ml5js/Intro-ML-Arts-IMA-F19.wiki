@@ -6,7 +6,7 @@ Class on Wednesday 11/20 and Monday 11/25 are dedicated to time to work on your 
 * 9:00 -
 * 9:15 -
 * 9:30 -
-* 9:45 -
+* 9:45 - Ethan
 * 10:15 - BREAK TO BEGIN CLASS
 * 10:30 - Andri
 * 10:40 - Alison
