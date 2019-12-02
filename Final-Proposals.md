@@ -23,5 +23,5 @@
 * Jeremy -- [Proposal sketch](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * Angelo -- [proposal](https://docs.google.com/presentation/d/1X2bR8wgsruFD2dYlHLlAu23Ie8-nzJj4ei8E81XiKQ0/edit#slide=id.g6b4a792290_0_35)
 * Carol -- [Proposal](https://wp.nyu.edu/carolavatarwk1/final-proposal-elevator/)
-* Peiling -- [FD Proposal](https://blog.jpl.design/posts/machine-learning-for-the-arts/finger-dance/)
+* Peiling -- [Handy](https://blog.jpl.design/posts/machine-learning-for-the-arts/handy/), [PDF](https://drive.google.com/file/d/1anlAhezCthWKF4x9mE_Ouc1IS5etMTQc/view?usp=sharing)
 
