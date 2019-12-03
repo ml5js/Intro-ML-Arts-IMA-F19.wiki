@@ -9,9 +9,9 @@ Bring something to take notes!
 If you are not sure how to design your testing, e-mail me and we'll discuss.
 
 ### Monday Dec 2 Presenters
-* Tony, Claire, Heather, Ethan, Andri, James, Robert, Jeremy
+* Tony, Claire, Heather, Andri, Jasmine, Robert
 
 ### Wednesday Dec 4 Presenters
-* Carol, Alison, Cass, Amin/Angelo, Jasmine, Peiling, Yulin
+* Carol, Ethan, Alison, Cass, Amin/Angelo, Peiling, Yulin, Jeremy, James
 
 
