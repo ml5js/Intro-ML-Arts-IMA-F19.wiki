@@ -1,0 +1,25 @@
+## Instructions
+1. Review the [Final Project Presentation and Documentation Guidelinees](https://github.com/ml5js/Intro-ML-Arts-IMA/tree/source/final).
+2. Link to your blog post below (**due Friday, December 13**)
+
+## Monday, 12/9
+* Name -- [title](url)
+* Robert --
+* Tony --
+* James --
+* Heather --
+* Claire --
+* Yulin --
+* Ethan --
+* Alison --
+
+## Wednesday, 12/11
+* Jasmine --
+* Andri --
+* Jeremy --
+* Cass --
+* Amin / Angelo --
+* Carol --
+* Peiling --
+
+
