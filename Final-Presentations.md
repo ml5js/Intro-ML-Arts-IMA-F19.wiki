@@ -11,7 +11,6 @@
 * Claire --
 * Yulin --
 * Ethan --
-* Alison --
 
 ## Wednesday, 12/11
 * Jasmine --
@@ -21,5 +20,6 @@
 * Amin / Angelo --
 * Carol --
 * Peiling --
+* Alison --
 
 
