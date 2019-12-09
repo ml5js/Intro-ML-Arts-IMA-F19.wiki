@@ -4,13 +4,14 @@
 
 ## Monday, 12/9
 * Name -- [title](url)
-* Robert --
-* Tony -- [DrumParty](https://docs.google.com/presentation/d/1YLo-j4qd-vh1mZuEGEVbbZce5vFrF9KX0wEPAW4Gt-k/edit?usp=sharing)
-* James --
-* Heather --
-* Claire --
-* Yulin --
-* Ethan --
+* 10:15: Robert --
+* 10:25: Tony -- [DrumParty](https://docs.google.com/presentation/d/1YLo-j4qd-vh1mZuEGEVbbZce5vFrF9KX0wEPAW4Gt-k/edit?usp=sharing)
+* 10:35: James --
+* 5 minute break
+* 10:50: Heather --
+* 11:00: Claire --
+* 11:10: Yulin --
+* 11:20: Ethan --
 
 ## Wednesday, 12/11
 * Jasmine --
