@@ -11,16 +11,15 @@
 * 10:50: Heather -- [Remembering Nostalgia](https://docs.google.com/presentation/d/17uxrR2u5OscV03cqi10gqwdOUtvVuS_4NazWUjDocUo/edit?usp=sharing)
 * 11:00: Claire --
 * 11:10: Yulin --
-* 11:20: Ethan --
 
 ## Wednesday, 12/11
-* Jasmine --
-* Andri --
-* Jeremy --
-* Cass --
-* Amin / Angelo --
-* Carol --
-* Peiling --
-* Alison --
-
-
+* 10:00: Jasmine --
+* 10:10: Andri --
+* 10:20: Jeremy --
+* 10:30: Cass --
+* 10:40: Amin / Angelo --
+* BUFFER / BREAK
+* 11:00: Carol --
+* 11:10: Peiling --
+* 11:20: Alison --
+* 11:30: Ethan --
