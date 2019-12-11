@@ -21,5 +21,5 @@
 * BUFFER / BREAK
 * 11:00: Amin / Angelo --
 * 11:10: Carol --
-* 11:20: Alison --
+* 11:20: Alison -- [Final Project](https://alisonhuang.weebly.com/ml5/final-project-lipnet-study)
 * 11:30: Ethan --
