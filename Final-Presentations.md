@@ -13,7 +13,7 @@
 * 11:10: Yulin --
 
 ## Wednesday, 12/11
-* 10:00:  Peiling --
+* 10:00:  Peiling -- [Handy (repo)](https://github.com/peilingjiang/handy)
 * 10:10: Jasmine --
 * 10:20: Andri --
 * 10:30: Jeremy --
