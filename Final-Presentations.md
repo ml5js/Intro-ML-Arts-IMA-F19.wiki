@@ -13,13 +13,13 @@
 * 11:10: Yulin --
 
 ## Wednesday, 12/11
-* 10:00: Jasmine --
-* 10:10: Andri --
-* 10:20: Jeremy --
-* 10:30: Cass --
-* 10:40: Amin / Angelo --
+* 10:00:  Peiling --
+* 10:10: Jasmine --
+* 10:20: Andri --
+* 10:30: Jeremy --
+* 10:40: Cass --
 * BUFFER / BREAK
-* 11:00: Carol --
-* 11:10: Peiling --
+* 11:00: Amin / Angelo --
+* 11:10: Carol --
 * 11:20: Alison --
 * 11:30: Ethan --
