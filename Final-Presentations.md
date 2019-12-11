@@ -16,7 +16,7 @@
 * 10:00:  Peiling -- [Handy (repo)](https://github.com/peilingjiang/handy)
 * 10:10: Jasmine --
 * 10:20: Andri --
-* 10:30: Jeremy --
+* 10:30: Jeremy -- [Slider](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * 10:40: Cass --
 * BUFFER / BREAK
 * 11:00: Amin / Angelo --
