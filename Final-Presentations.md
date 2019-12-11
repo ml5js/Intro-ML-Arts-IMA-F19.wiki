@@ -15,7 +15,7 @@
 ## Wednesday, 12/11
 * 10:00:  Peiling -- [Handy (repo)](https://github.com/peilingjiang/handy)
 * 10:10: Jasmine --
-* 10:20: Andri --
+* 10:20: Andri --[presentation(https://docs.google.com/presentation/d/1JfuU_KtQNBz87mXEP1xLE5v32KAD7pEOoR7S5iqJH2c/edit?usp=sharing)
 * 10:30: Jeremy -- [Slider](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * 10:40: Cass --
 * BUFFER / BREAK
