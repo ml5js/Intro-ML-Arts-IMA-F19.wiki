@@ -18,3 +18,4 @@
 * Cass --  [week9](http://wp.nyu.edu/hy1460/2019/11/04/ml-week-9/)
 * Peiling -- [ML for Computational Design](https://blog.jpl.design/posts/machine-learning-for-the-arts/the-way-runway/)
 * Alison -- [Week 9](https://alisonhuang.weebly.com/ml5/week-9)
+* Jeremy -- [week 9](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
