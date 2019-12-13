@@ -9,7 +9,7 @@
 * 10:35: James -- [way-wayback machine](https://docs.google.com/presentation/d/1hQJz-vjvlJyDu1tMsokx6X1he2MOcnWYJtG2nj6RTes/edit?usp=sharing)
 * 5 minute break
 * 10:50: Heather -- [Remembering Nostalgia](https://docs.google.com/presentation/d/17uxrR2u5OscV03cqi10gqwdOUtvVuS_4NazWUjDocUo/edit?usp=sharing)
-* 11:00: Claire --[presentation](https://docs.google.com/presentation/d/1FQlBwNir9nv0qoDtYFEQdO1BrlmVqZhSh3kTH6iGQ7k/edit#slide=id.p) [documentation(updated)] (https://wp.nyu.edu/xm572/2019/12/13/old-silent-movie-live-performance/)
+* 11:00: Claire --[presentation](https://docs.google.com/presentation/d/1FQlBwNir9nv0qoDtYFEQdO1BrlmVqZhSh3kTH6iGQ7k/edit#slide=id.p) ,[documentation] (https://wp.nyu.edu/xm572/2019/12/13/old-silent-movie-live-performance/)
 * 11:10: Yulin --
 
 ## Wednesday, 12/11
