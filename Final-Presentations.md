@@ -19,7 +19,7 @@
 * 10:30: Jeremy -- [Documentation](https://spark.adobe.com/page/ZPgK1gIDWxnh6/)
 * 10:40: Cass --
 * BUFFER / BREAK
-* 11:00: Amin / Angelo --
+* 11:00: Amin / Angelo -- [Final Documentation](https://wp.nyu.edu/aaa1072/2019/12/13/final-documentation/)
 * 11:10: Carol --
 * 11:20: Alison -- [Final Project](https://alisonhuang.weebly.com/ml5/final-project-lipnet-study)
 * 11:30: Ethan --
