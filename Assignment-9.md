@@ -19,3 +19,4 @@
 * Peiling -- [ML for Computational Design](https://blog.jpl.design/posts/machine-learning-for-the-arts/the-way-runway/)
 * Alison -- [Week 9](https://alisonhuang.weebly.com/ml5/week-9)
 * Jeremy -- [week 9](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
+* Ethan -- [Week 9](https://docs.google.com/document/d/1ehIojWFmGaqq40FXpeH-dDwFhkyy1v9WN5ptWxcnawA/edit?usp=sharing)
