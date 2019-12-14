@@ -10,7 +10,7 @@
 * 5 minute break
 * 10:50: Heather -- [Remembering Nostalgia](https://docs.google.com/presentation/d/17uxrR2u5OscV03cqi10gqwdOUtvVuS_4NazWUjDocUo/edit?usp=sharing) , [Documentation](https://medium.com/heathers-ima-blog/final-project-documentation-aaca935926bb)
 * 11:00: Claire --[presentation](https://docs.google.com/presentation/d/1FQlBwNir9nv0qoDtYFEQdO1BrlmVqZhSh3kTH6iGQ7k/edit#slide=id.p) ,[documentation](https://wp.nyu.edu/xm572/2019/12/13/old-silent-movie-live-performance/)
-* 11:10: Yulin --
+* 11:10: Yulin --[final presentation](https://docs.google.com/presentation/d/1xIkgWEt3Iop9EFccHaq67qV89AQFvhUnEoLQe9OrYZQ/edit?usp=sharing) , [documentation](https://yulinlai.wordpress.com/2019/12/14/final-project-documentation/)
 
 ## Wednesday, 12/11
 * 10:00:  Peiling -- Handy [Repo](https://github.com/peilingjiang/handy), [Blog](https://blog.jpl.design/posts/machine-learning-for-the-arts/handy/)
