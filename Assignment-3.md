@@ -19,6 +19,7 @@
 * Yulin- [Week 3 Assignment](https://yulinlai.wordpress.com/2019/09/22/automatic-fan-activator/)
 * Hetaher - [Violinist / Guitarist](https://www.heatherhkim.com/project-06)
 * Amin Ali - [Sept22](https://wp.nyu.edu/aaa1072/2019/09/22/sept-22-2019/)
+* Ethan - [Dual Sentiment Analysis](https://docs.google.com/document/d/14GS4AHPzzp1ekIVJfuqOsX1_lfcfdBwRNwYeb0vBViE/edit?usp=sharing)
 
 ## Groups
 * Robert, Jeremy
