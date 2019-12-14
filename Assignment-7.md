@@ -17,3 +17,4 @@
 * Alison -- [Week 6](https://alisonhuang.weebly.com/ml5/week-6), [sketchrnn](https://editor.p5js.org/ach549@nyu.edu/sketches/0aftHHCeJ)
 * Heather -- [Assignment 7](https://medium.com/@heatherkim_75557/assignment-7-140fac655f6b), [Cat and a table](https://editor.p5js.org/kimhy1031/sketches/wKGf8Rd9s)
 * Jeremy -- [post](https://spark.adobe.com/page/z4BQvhR9rz1Mu/), [sketch](https://editor.p5js.org/jeremycricchus@gmail.com/sketches/F5vas3E26)
+* Ethan -- [Assignment 7](https://docs.google.com/document/d/1bJKdx6Au6X6rb-qOAm_gbJJRlR7NZtUkfR7KyHPzE8I/edit?usp=sharing), [Draw the Sea](https://draw-the-sea.glitch.me/)
