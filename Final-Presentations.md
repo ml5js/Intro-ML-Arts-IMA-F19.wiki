@@ -23,4 +23,4 @@
 * Angelo -- [final doc](https://wp.nyu.edu/tisch-lactoseintolerance/2019/12/13/final-project-gesture-based-interaction-for-virtual-spaces/)
 * 11:10: Carol -- [documentation](https://wp.nyu.edu/carolavatarwk1/final-documentation/)
 * 11:20: Alison -- [Final Project](https://alisonhuang.weebly.com/ml5/final-project-lipnet-study)
-* 11:30: Ethan --
+* 11:30: Ethan -- [Albus Final Presentation](https://docs.google.com/presentation/d/1KIQPKUVx309sFsdo6SJjlDeHVXlhi9z-AQQRVBXezB8/edit?usp=sharing)
