@@ -21,6 +21,6 @@
 * BUFFER / BREAK
 * 11:00: Amin  -- [Final Documentation](https://wp.nyu.edu/aaa1072/2019/12/13/final-documentation/)
 * Angelo -- [final doc](https://wp.nyu.edu/tisch-lactoseintolerance/2019/12/13/final-project-gesture-based-interaction-for-virtual-spaces/)
-* 11:10: Carol --
+* 11:10: Carol -- [documentation](https://wp.nyu.edu/carolavatarwk1/final-documentation/)
 * 11:20: Alison -- [Final Project](https://alisonhuang.weebly.com/ml5/final-project-lipnet-study)
 * 11:30: Ethan --
