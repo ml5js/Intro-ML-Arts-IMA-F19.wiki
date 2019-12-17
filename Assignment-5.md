@@ -19,4 +19,4 @@
 * Jasmine Sun -- [Week 5 Assignment](https://wp.nyu.edu/machinelearningjasmine/2019/10/07/hw-5b/), [MuscleMuscle](https://editor.p5js.org/Jasmine/sketches/TJrelnPA_)
 * Ethan Printz -- [Assignment 5](https://ethanprintz.com/MachineLearningForArt/Assignment5/)
 * Claire Ma -- [Assignment 5](https://wp.nyu.edu/xm572/2019/10/08/assignment5)/[sketch](https://editor.p5js.org/ClaireMa/sketches/iWOqXCm_j)
-* Cass Yao -- [5](https://wp.nyu.edu/hy1460/2019/10/09/ml-hw-5/)
+* Cass Yao -- [5](https://wp.nyu.edu/hy1460/2019/10/09/ml-hw-5/), [p5sketch](https://editor.p5js.org/Cass_Yao/sketches/8J4K4Cz5b)
