@@ -17,7 +17,7 @@
 * 10:10: Jasmine -- [documentation](https://wp.nyu.edu/machinelearningjasmine/2019/12/13/final-documentation/)
 * 10:20: Andri --[Presentation](https://docs.google.com/presentation/d/1JfuU_KtQNBz87mXEP1xLE5v32KAD7pEOoR7S5iqJH2c/edit?usp=sharing), [Documentation](https://docs.google.com/document/d/1HyyFPoDuJlonDdSu5iWrIUWnumPAp6unR5qdY23lyvs/edit?usp=sharing), [Project](https://www.andrikumar.com/intimateinteractions)
 * 10:30: Jeremy -- [Documentation](https://spark.adobe.com/page/ZPgK1gIDWxnh6/)
-* 10:40: Cass --
+* 10:40: Cass -- [final documentation](https://wp.nyu.edu/hy1460/2019/12/14/final-project-documentation/)
 * BUFFER / BREAK
 * 11:00: Amin  -- [Final Documentation](https://wp.nyu.edu/aaa1072/2019/12/13/final-documentation/)
 * Angelo -- [final doc](https://wp.nyu.edu/tisch-lactoseintolerance/2019/12/13/final-project-gesture-based-interaction-for-virtual-spaces/)
