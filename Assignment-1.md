@@ -20,3 +20,4 @@
 * Lyujiang Chen (Jeremy) -- [Posts](https://spark.adobe.com/page/z4BQvhR9rz1Mu/)
 * Alison Huang -- [HW1](https://alisonhuang.weebly.com/ml5/week-1)
 * Jasmine Sun -- [Assignment1](https://docs.google.com/document/d/1pRsiJ7dDK0QU6MOEv7XG23jdQA5Lqdg-mYEsrBt9YY0/edit)
+* Cass Yao -- [Assignment1](https://docs.google.com/document/d/1mKgSXzyXQqL44E4eG55ibzFXzmYoUN83YRSpBNzOu3Y/edit)
