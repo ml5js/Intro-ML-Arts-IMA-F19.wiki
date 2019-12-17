@@ -17,4 +17,4 @@
 * Heather Kim -- [Assignment 6](https://medium.com/heathers-ima-blog/assignment-6-6d1aaf2451df), [Sketch](https://editor.p5js.org/kimhy1031/sketches/nOu_4XW4O)
 * Jasmine Sun --  [人言可畏 word kills](https://wp.nyu.edu/machinelearningjasmine/2019/10/14/week-6-cnn/),[p5 sketch](https://editor.p5js.org/Jasmine/sketches/0x86bLOVC)
 * Jeremy Chen -- [post](https://spark.adobe.com/page/z4BQvhR9rz1Mu/), [sketch](https://editor.p5js.org/jeremycricchus@gmail.com/sketches/Mxs9qeXRg)
-* Cass Yao -- [6](https://wp.nyu.edu/hy1460/2019/12/14/ml-2a/)
+* Cass Yao -- [6](https://wp.nyu.edu/hy1460/2019/12/14/ml-6/)
