@@ -20,3 +20,4 @@
 * Ethan Printz -- [Assignment 2A](https://ethanprintz.com/MachineLearningForArt/Assignment2A/)
 * Tony Xie -- [Assignment 2A](https://tony424681200.wordpress.com/)
 * Alison Huang -- [Assignment 2A](https://alisonhuang.weebly.com/ml5/week-2)
+* Cass Yao -- [homework 2A](https://wp.nyu.edu/hy1460/2019/12/14/ml-2a/)
